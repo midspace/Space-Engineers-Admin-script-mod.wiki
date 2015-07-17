@@ -10,11 +10,11 @@ There are several enhancements in this command to make private communication eas
 @@ {message}
   Function: Sends a {message} to your 'whisperparnter'.
 
-@@@ {player} <message>
-  Function: Sets the specified {player} to your 'whisperpartner' and optionally sends him a private <message>.
+@@@ {player} &lt;message&gt
+  Function: Sets the specified {player} to your 'whisperpartner' and optionally sends him a private &lt;message&gt.
 
-@@@@ <message>
-  Function: Sets your 'whisperpartner' to the last player who whispered to you and optionally sends him a private <message>.
+@@@@ &lt;message&gt;
+  Function: Sets your 'whisperpartner' to the last player who whispered to you and optionally sends him a private &lt;message&gt;.
 
 @@@@@ {message}
   Function: Sends a private {message} to the last player who whispered to you.
