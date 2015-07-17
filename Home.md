@@ -41,7 +41,7 @@ A full list of current commands is available in the following pages.
 
 <h3>Multiplayer functionality</h3>
 <table>
-<tr><td><a href="Message-of-the-day-(motd)-&-server-configuration">Message of the day (motd) & server configuration</a></td></tr>
+<tr><td><a href="Message-of-the-day-(motd)-&-server-configuration">Message of the day (motd) & server configuration</a></td>
 <td>Servers, both dedicated and hosted can provide a message of the day that appears when a player first spawns into your game.</td></tr>
 <tr><td><a href="Private-messaging">Private messaging</a></td>
 <td>Players can send private messages to one another.</td></tr>
