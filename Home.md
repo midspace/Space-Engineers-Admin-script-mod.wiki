@@ -10,7 +10,9 @@ Including position, motd, prefabs, antigrief, faction, message management, and m
 Press 'Enter' in game to open the chat box, and type a command like "/pos" to display your position.
 
 In single player, almost all of the commands are available for use.
-In multiplayer most commands are available to the Admin only, whilst a few are available to normal players.
+In multiplayer most commands are available to the Admin only, whilst a few are available to normal players, unless a particular player has been granted special permission to access a chat command.
+
+Whilst in game, at any time the commands "/?" or "/help" may be used to get a list of available commands, and "/help <name>" to get detailed information about a particular command.
 
 A full list of current commands is available in the following pages.
 
