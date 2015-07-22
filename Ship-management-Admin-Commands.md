@@ -16,6 +16,11 @@ or
 <tr><td><b>/on {#}</b></td><td>Turns on all reactor and battery power in the specified {#} ship.</td></tr>
 <tr><td><b>/claim {#}</b></td><td>Claims ownership of the {#} specified ship. All own-able blocks are transferred to you.</td></tr>
 <tr><td><b>/revoke {#}</b></td><td>Removes ownership of all cubes in specified {#} ship.</td></tr>
-<tr><td><b>/scaledown {#}</b></td><td>Converts a large ship into a small ship, also converts all cubes to small. Cubes that do not have a match will be removed. Note, this is still in progress and some cubes do not have a correct rotation.</td></tr>
-<tr><td><b>/scaleup {#}</b></td><td>Converts a small ship into a large ship, also converts all cubes to large. Cubes that do not have a match will be removed. Note, this is still in progress and some cubes do not have a correct rotation.</td></tr>
+<tr><td><b>/scaledown {#}</b></td><td>Converts a large ship into a small ship, also converts all cubes to small.
+Cubes that do not have a match will be removed.
+Note, this is still in progress and some cubes do not have a correct rotation. Subgrids are not supported as yet (wheels, rotors, pistons).</td></tr>
+<tr><td><b>/scaleup {#}</b></td><td>Converts a small ship into a large ship, also converts all cubes to large.
+Cubes that do not have a match will be removed.
+Note, this is still in progress and some cubes do not have a correct rotation.
+Subgrids are not supported as yet (wheels, rotors, pistons).</td></tr>
 </table>
