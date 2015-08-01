@@ -1,7 +1,10 @@
 The following are Admin only commands for asteroid management:
 <table>
 <tr><td><b>/listasteroids {filter}</b></td><td>List in-game asteroids. Optional {filter} to refine your search by name.</td></tr>
-<tr><td><b>/rotateroid {name} {yaw} {pitch} {roll}</b></td><td>Rotates the specified Asteroid {name} about {yaw} {pitch} {roll}. ie, "/rotateroid baseasteroid1 -90 180 0"</td></tr>
+<tr><td><b>/rotateroid {name} {yaw} {pitch} {roll}</b></td><td>Rotates the specified Asteroid {name} about {yaw} {pitch} {roll}.<br/>
+
+Examples:<br/>
+/rotateroid baseasteroid1 -90 180 0</td></tr>
 <tr><td><b>/createroid {X} {Y} {Z} {Size} {Name}</b></td><td>Creates an empty Asteroid space at location {X,Y,Z} of cubic {Size}. The size must be multiple of 64.</td></tr>
 <tr><td><b>/createroidsphere {Name} {X} {Y} {Z} {Parts} {Material} {Diameter}</b></td><td>This command is used to generate a sphere asteroid at the exact center of the specified co-ordinates, with multiple layers.<br/>
 This command is limited to offline only, as it is too processor intensive to run in a multiplayer game.<br/>
