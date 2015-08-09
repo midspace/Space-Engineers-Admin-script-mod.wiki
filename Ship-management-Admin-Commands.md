@@ -3,7 +3,7 @@ The following are Admin only commands for ship management:
 <tr><td><b>/listprefabs {filter}</b></td><td>List ships in the Prefabs. Optional {filter} to refine your search by name.</td></tr>
 <tr><td><b>/addprefab {#}</b></td><td>Add the specified {#} prefab. Spawns the specified prefab ship directly in front of player.</td></tr>
 <tr><td><b>/addwireframe {#}</b></td><td>Add the specified {#} prefab as an un-built ship. Spawns the specified a ship 2m directly in front of player.</td></tr>
-<tr><td><b>/deleteship {#}</b></td><td>Deletes the specified {#} ship.</td></tr>
+<tr><td><b>/deleteship {#}</b></td><td>Deletes the targeted ship or the specified {#} ship.</td></tr>
 <tr><td><b>/destructable On|Off {#}<br/>
 or<br/>
 /destruct On|Off {#}</b></td><td>Set the specified {#} ship as destructable. Ship will be removed and regenerated to apply the setting.</td></tr>
@@ -16,10 +16,10 @@ or<br/>
 <tr><td><b>/claim {#}</b></td><td>Claims ownership of the {#} specified ship. All own-able blocks are transferred to you.</td></tr>
 <tr><td><b>/revoke {#}</b></td><td>Removes ownership of all cubes in specified {#} ship.</td></tr>
 <tr><td><b>/scaledown {#}</b></td><td>Converts a large ship into a small ship, also converts all cubes to small.
-Cubes that do not have a match will be removed.
+Cubes that do not have a match will be removed.<br/>
 Note, this is still in progress and some cubes do not have a correct rotation. Subgrids are not supported as yet (wheels, rotors, pistons).</td></tr>
-<tr><td><b>/scaleup {#}</b></td><td>Converts a small ship into a large ship, also converts all cubes to large.
-Cubes that do not have a match will be removed.
-Note, this is still in progress and some cubes do not have a correct rotation.
+<tr><td><b>/scaleup {#}</b></td><td>Converts a small ship into a large ship, also converts all cubes to large.<br/>
+Cubes that do not have a match will be removed.<br/>
+Note, this is still in progress and some cubes do not have a correct rotation.<br/>
 Subgrids are not supported as yet (wheels, rotors, pistons).</td></tr>
 </table>
