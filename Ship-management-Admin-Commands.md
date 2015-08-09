@@ -4,10 +4,9 @@ The following are Admin only commands for ship management:
 <tr><td><b>/addprefab {#}</b></td><td>Add the specified {#} prefab. Spawns the specified prefab ship directly in front of player.</td></tr>
 <tr><td><b>/addwireframe {#}</b></td><td>Add the specified {#} prefab as an un-built ship. Spawns the specified a ship 2m directly in front of player.</td></tr>
 <tr><td><b>/deleteship {#}</b></td><td>Deletes the specified {#} ship.</td></tr>
-<tr><td><b>/destructable On|Off {#}
-or
-/destruct On|Off {#}
-</b></td><td>Set the specified {#} ship as destructable. Ship will be removed and regenerated to apply the setting.</td></tr>
+<tr><td><b>/destructable On|Off {#}<br/>
+or<br/>
+/destruct On|Off {#}</b></td><td>Set the specified {#} ship as destructable. Ship will be removed and regenerated to apply the setting.</td></tr>
 <tr><td><b>/pasteprefab {#}</b></td><td>Pastes the specified {#} prefab from clipboard (Works only in Creative mode, ignores disabled Copy/Paste.)</td></tr>
 <tr><td><b>/listships {filter}</b></td><td>List in-game ships/stations. Optional {filter} to refine your search by ship name or antenna/beacon name.</td></tr>
 <tr><td><b>/listships2 {filter}</b></td><td>List in-game ships/stations, position and distance. Optional {filter} to refine your search by ship name or antenna/beacon name.</td></tr>
