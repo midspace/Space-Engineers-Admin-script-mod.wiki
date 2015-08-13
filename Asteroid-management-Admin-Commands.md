@@ -1,6 +1,7 @@
 The following are Admin only commands for asteroid management:
 <table>
 <tr><td><b>/listasteroids {filter}</b></td><td>List in-game asteroids. Optional {filter} to refine your search by name.</td></tr>
+<tr><td><b>/listplanets {filter}</b></td><td>List in-game planets. Optional {filter} to refine your search by name.</td></tr>
 <tr><td><b>/rotateroid {name} {yaw} {pitch} {roll}</b></td><td>Rotates the specified Asteroid {name} about {yaw} {pitch} {roll}.<br/>
 
 Examples:<br/>
