@@ -14,6 +14,11 @@ Other languages work if set before loading world.</td></tr>
 <tr><td><b>/invins {type name|name} {amount}</b></td><td>Adds a specified item to the targeted cube in your crosshairs (ore, ingot, or item), {name}, {amount}.<br/>
 ie, "ore gold 98.12", "steel plate 25", "200mm 10".<br/>
 Partial names are acceptable as long as they are unique.<br/>
-Other languages work if set before loading world.</td></tr>
+Other languages work if set before loading world.<br/>
+<br/>
+Examples:<br/>
+/invinsert ice 100000<br/>
+/invins radio 120<br/>
+/invins 200mm 250</td></tr>
 <tr><td><b>/invclear {#}</b></td><td>The specified {#} player is cleared of all inventory.</td></tr>
 </table>
