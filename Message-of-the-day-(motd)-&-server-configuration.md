@@ -24,8 +24,9 @@ With this setting you can set a title to your message of the day. It will appear
 If this is set to true, the motd will appear as a chat message instead of a mission screen. Keep in mind that the head line will not appear in chat.
  
 <h1>Motd variables:</h1>
-There are some variables you can use in the text of the motd that will be initialized when the server starts. Currently the following are available:<br/>
-- %SERVER_NAME% - will be replaced by the server's name<br/>
-- %SERVER_PORT% - will be replaced by the server's port<br/>
-- %WORLD_NAME% - will be replaced by the loaded world's name<br/>
+There are some variables you can use in the text of the motd that will be initialized when the server starts. Currently the following are available:
+- %SERVER_NAME% - will be replaced by the server's name
+- %SERVER_PORT% - will be replaced by the server's port
+- %WORLD_NAME% - will be replaced by the loaded world's name
+
 If you have ideas for further variables please let us know.
