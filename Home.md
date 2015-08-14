@@ -1,6 +1,6 @@
 Welcome to the Space-Engineers-Admin-script-mod wiki!
 
-For the latest published version of the Admin script mod, please subscribe to it on its [Steam Community page](http://steamcommunity.com/sharedfiles/filedetails/?id=316190120).
+For the latest published version of the [Admin script mod](http://steamcommunity.com/sharedfiles/filedetails/?id=316190120), please subscribe to it on its [Steam Community page](http://steamcommunity.com/sharedfiles/filedetails/?id=316190120).
 
 
 
