@@ -15,6 +15,7 @@ Think of it as a personal FTL drive!</td></tr>
 +Z = Backward</td></tr><br/>
 <tr><td><b>/tp {X} {Y} {Z}<br/>
 /tp GPS<br/>
+/tp ID<br/>
 /tp S####<br/>
 /tp C####<br/>
 /tp P####<br/>
@@ -22,6 +23,7 @@ Think of it as a personal FTL drive!</td></tr>
 /tp {name}</b></td><td>Teleport player or piloted ship safely to the:<br/>
 * specified coordinate {X Y Z}.<br/>
 * GPS coordinate.<br/>
+* Last item identified with /id<br/>
 * Ship hotlist number.<br/>
 * player Character hotlist number.<br/>
 * Planet hotlist number.<br/>
