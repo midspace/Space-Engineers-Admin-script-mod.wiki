@@ -26,9 +26,9 @@ A full list of current commands is available in the following pages.
 <tr><td><a href="Player-management-Admin-Commands">Player management Admin</a></td>
 <td>/status, /eject, /slay, /smite, /forceban, /forcekick, /pardon</td></tr>
 <tr><td><a href="Movement-position-management-Admin-Commands">Movement/position management Admin</a></td>
-<td>/j, /setvector, /flyto, /back, /speed, /to, /tp, /tps, /tpp, /tpfav, /tpsave, /tpdel, /tplist</td></tr>
+<td>/j, /setvector, /flyto, /back, /speed, /to, /tp, /tpx, /tps, /tpp, /tpfav, /tpsave, /tpdel, /tplist</td></tr>
 <tr><td><a href="Inventory-management-Admin-Commands">Inventory management Admin</a></td>
-<td>/countobjects, /pullobjects, /collectobjects, /drop, /invadd, /invins, /invclear</td></tr>
+<td>/countobjects, /pullobjects, /collectobjects, /drop, /invadd, /invins, /invinsert, /invclear</td></tr>
 <tr><td><a href="Ship-management-Admin-Commands">Ship management Admin</a></td>
 <td>/listprefabs, /addprefab, /addwireframe, /pasteprefab, /listships, /listships2, /stop, /off, /on, /claim, /revoke, /deleteship, /scaledown, /scaleup</td></tr>
 <tr><td><a href="Faction-management-Admin-Commands">Faction management Admin</a></td>
@@ -38,15 +38,18 @@ A full list of current commands is available in the following pages.
 <tr><td><a href="Session-management-Admin-Commands">Session management Admin</a></td>
 <td>/copypaste, /creative, /spectator, /weapons</td></tr>
 <tr><td><a href="Miscellaneous-Admin-Commands">Miscellaneous Admin</a></td>
-<td>/id, /detail, /bomb /meteor, /save, /stopall</td></tr>
+<td>/id, /detail, /bomb, /meteor, /save, /stopall</td></tr>
 </table>
 
 <h3>Multiplayer functionality</h3>
 <table>
-<tr><td><a href="Message-of-the-day-(motd)-&-server-configuration">Message of the day (motd) & server configuration</a></td>
-<td>Servers, both dedicated and hosted can provide a message of the day that appears when a player first spawns into your game.</td></tr>
+<tr><td><a href="Message-of-the-day-(motd)-&-server-configuration">Message of the day (motd) & server configuration.</a></td>
+<td>Servers, both dedicated and hosted can provide a message of the day that appears when a player first spawns into your game.<br/>
+/motd, /cfg, /config</td></tr>
 <tr><td><a href="Private-messaging">Private messaging</a></td>
-<td>Players can send private messages to one another.</td></tr>
+<td>Players can send private messages to one another.<br/>
+/msg, @, /tell, @@, @@@, @@@@, @@@@@, @?</td></tr>
 <tr><td><a href="Permissions">Permissions</a></td>
-<td>Access levels can be applied to individual users or groups of users on a server.</td></tr>
+<td>Access levels can be applied to individual users or groups of users on a server.<br/>
+/permission, /perm</td></tr>
 </table>
