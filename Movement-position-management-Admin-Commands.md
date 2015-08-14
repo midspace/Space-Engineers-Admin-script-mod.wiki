@@ -34,6 +34,7 @@ Examples:<br/>
 /tp -49483.15 439873.24 30.5 <br/>
 /tp GPS:Screaming Angels #1:3.75:-3.75:-11.25:<br/>
 /tp "Screaming Angels"<br/>
+/tp id<br/>
 /tp "Large Ship 4890"</td></tr>
 <tr><td><b>/tpx ...</b></td><td>The same as using "/tp ...", except no safety checks are done. You will be teleported to the location determined to be as close as possible.</td></tr>
 <tr><td><b>/tps {#}</b></td><td>Teleport player to the specified ship {#}. (does not teleport ship to ship) </td></tr>
