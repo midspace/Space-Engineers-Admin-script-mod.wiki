@@ -28,17 +28,17 @@ A full list of current commands is available in the following pages.
 <tr><td><a href="Movement-position-management-Admin-Commands">Movement/position management Admin</a></td>
 <td>/j, /setvector, /flyto, /back, /speed, /to, /tp, /tps, /tpp, /tpfav, /tpsave, /tpdel, /tplist</td></tr>
 <tr><td><a href="Inventory-management-Admin-Commands">Inventory management Admin</a></td>
-<td>/countobjects, /pullobjects, /collectobjects, /drop, /invadd, /invclear</td></tr>
+<td>/countobjects, /pullobjects, /collectobjects, /drop, /invadd, /invins, /invclear</td></tr>
 <tr><td><a href="Ship-management-Admin-Commands">Ship management Admin</a></td>
 <td>/listprefabs, /addprefab, /addwireframe, /pasteprefab, /listships, /listships2, /stop, /off, /on, /claim, /revoke, /deleteship, /scaledown, /scaleup</td></tr>
 <tr><td><a href="Faction-management-Admin-Commands">Faction management Admin</a></td>
 <td>/fd, /fj, /fk, /fr, /fp</td></tr>
 <tr><td><a href="Asteroid-management-Admin-Commands">Asteroid management Admin</a></td>
-<td>/listasteroids, /rotateroid, /createroid, /createroidsphere, /listvoxels, /addvoxel, /scanore</td></tr>
+<td>/listasteroids, /listplanets, /rotateroid, /createroid, /createroidsphere, /listvoxels, /addvoxel, /scanore</td></tr>
 <tr><td><a href="Session-management-Admin-Commands">Session management Admin</a></td>
 <td>/copypaste, /creative, /spectator, /weapons</td></tr>
 <tr><td><a href="Miscellaneous-Admin-Commands">Miscellaneous Admin</a></td>
-<td>/id, /detail, /meteor, /savegame, /stopall</td></tr>
+<td>/id, /detail, /bomb /meteor, /save, /stopall</td></tr>
 </table>
 
 <h3>Multiplayer functionality</h3>
