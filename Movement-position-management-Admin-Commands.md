@@ -13,28 +13,35 @@ Think of it as a personal FTL drive!</td></tr>
 +Y = Up<br/>
 -Z = Forward<br/>
 +Z = Backward</td></tr><br/>
-<tr><td><b>/tp {X} {Y} {Z}<br/>
-/tp GPS<br/>
-/tp ID<br/>
-/tp S####<br/>
-/tp C####<br/>
-/tp P####<br/>
-/tp A####<br/>
-/tp {name}</b></td><td>Teleport player or piloted ship safely to the:<br/>
-* specified coordinate {X Y Z}.<br/>
-* GPS coordinate.<br/>
-* Last item identified with /id<br/>
-* Ship hotlist number.<br/>
-* player Character hotlist number.<br/>
-* Planet hotlist number.<br/>
-* Asteroid hotlist number.<br/>
-* named ship, player, planet, asteroid.<br/>
+<tr><td><b>/tp ...</b></td><td>Teleport player or piloted ship safely:<br/>
+<b>/tp {X} {Y} {Z}</b><br/>
+* To the specified coordinate {X Y Z}.<br/>
+* Example: /tp -49483.15 439873.24 30.5 <br/>
 <br/>
-Examples:<br/>
-/tp -49483.15 439873.24 30.5 <br/>
-/tp GPS:Screaming Angels #1:3.75:-3.75:-11.25:<br/>
+<b>/tp GPS</b><br/>
+* To a GPS coordinate.<br/>
+* Example: /tp GPS:Screaming Angels #1:3.75:-3.75:-11.25:<br/>
+<br/>
+<b>/tp ID</b><br/>
+* To the Last item identified with /id<br/>
+* Example: /tp id<br/>
+<br/>
+<b>/tp S####</b><br/>
+* To the Ship hotlist number.<br/>
+* Example: /tp S24<br/>
+<br/>
+<b>/tp C####</b><br/>
+* To the player Character hotlist number.<br/>
+<br/>
+<b>/tp P####</b><br/>
+* To the Planet hotlist number.<br/>
+<br/>
+<b>/tp A####</b><br/>
+* To the Asteroid hotlist number.<br/>
+<br/>
+<b>/tp {name}</b><br/>
+* To a named ship, player, planet, asteroid.<br/>
 /tp "Screaming Angels"<br/>
-/tp id<br/>
 /tp "Large Ship 4890"</td></tr>
 <tr><td><b>/tpx ...</b></td><td>The same as using "/tp ...", except no safety checks are done. You will be teleported to the location determined to be as close as possible.</td></tr>
 <tr><td><b>/tps {#}</b></td><td>Teleport player to the specified ship {#}. (does not teleport ship to ship) </td></tr>
