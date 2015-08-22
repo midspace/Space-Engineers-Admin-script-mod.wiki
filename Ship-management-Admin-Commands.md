@@ -19,7 +19,7 @@ Examples:<br/>
 /destruct off largeship 4867</td></tr>
 <tr><td><b>/pasteprefab {#}</b></td><td>Pastes the specified {#} prefab from clipboard (Works only in Creative mode, ignores disabled Copy/Paste.)</td></tr>
 <tr><td><b>/listships {filter}</b></td><td>List in-game ships/stations. Optional {filter} to refine your search by ship name or antenna/beacon name.</td></tr>
-<tr><td><b>/listships2 {filter}</b></td><td>List in-game ships/stations, position and distance. Optional {filter} to refine your search by ship name or antenna/beacon name.</td></tr>
+<tr><td><b>/elistships {filter}</b></td><td>List in-game ships/stations, position and distance. Optional {filter} to refine your search by ship name or antenna/beacon name.</td></tr>
 <tr><td><b>/stop {#}</b></td><td>Stops the specified {#} ship. Turns on dampeners, and initiates thrusters. Unpowered ships will also stop.Includes attached rotors and pistons!</td></tr>
 <tr><td><b>/off {#}</b></td><td>Turns off all reactor and battery power in the specified {#} ship.</td></tr>
 <tr><td><b>/on {#}</b></td><td>Turns on all reactor and battery power in the specified {#} ship.</td></tr>
