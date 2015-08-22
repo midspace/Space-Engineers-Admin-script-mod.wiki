@@ -11,7 +11,7 @@ There are several enhancements in this command to make private communication eas
   Function: Sends a {message} to your 'whisperparnter'.
 
 @@@ {player} &lt;message&gt;<br/>
-  Function: Sets the specified {player} to your 'whisperpartner' and optionally sends him a private &lt;message&gt.
+  Function: Sets the specified {player} to your 'whisperpartner' and optionally sends him a private &lt;message&gt;.
 
 @@@@ &lt;message&gt;<br/>
   Function: Sets your 'whisperpartner' to the last player who whispered to you and optionally sends him a private &lt;message&gt;.
