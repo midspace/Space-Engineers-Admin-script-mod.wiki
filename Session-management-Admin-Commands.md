@@ -30,7 +30,7 @@ Examples:<br/>
 /creative off private<br/>
 /creative on private<br/>
 <br/>
-<b>Note: "/creative private on" is not working currently under SE 01.93</b>
+<b>Note: "/creative private on" has been fixed under SE 01.96</b>
 </td></tr>
 <tr><td><b>/Spectator {on|off} <private></b></td><td>Turns Spectator mode on or off for all players. Add the word "private" for you only.<br/>
 This works on Single player, as well as Multiplayer.<br/>
