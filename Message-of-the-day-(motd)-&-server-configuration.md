@@ -14,14 +14,32 @@ C:\ProgramData\SpaceEngineersDedicated\{ServiceName}\Storage\316190120.sbm_midsp
  
 <h1>Configuration:</h1>
 The other file contains the server configuration. The file is XML based, for learning how to use XML please visit http://www.w3schools.com/xml/. The server configuration contains several settings and we might add some more later. Currently it contains the following:
-- 'WorldLocation'
+- 'WorldLocation'<br/>
 This is not a setting at all. It just let you know to which world this cfg is connected so that you don't have to search which one has the id the file name contains.
-- 'MotdFileSuffix'
+
+- 'MotdFileSuffix'<br/>
 This setting refers to the suffix of your motd file. By changing it you can set several worlds to one motd file or each world to another one. If you change it and no file with this suffix can be found, a new empty motd file will be created. By default it is the name of the world.
-- 'MotdHeadLine'
+
+- 'MotdHeadLine'<br/>
 With this setting you can set a title to your message of the day. It will appear as the objective of the mission screen the motd is displayed in. Don't use too many characters here otherwise they might appear outside the mission screen. About 30 characters should be fine in most cases. 
-- 'MotdShowInChat'
+
+- 'MotdShowInChat'<br/>
 If this is set to true, the motd will appear as a chat message instead of a mission screen. Keep in mind that the head line will not appear in chat.
+
+- 'LogPrivateMessages'<br/>
+This setting determines if private messages are logged or not. By default the logging is enabled.
+
+- 'ForceBannedPlayers'<br/>
+The information about forcebanned players is stored here. I do not recommend making changes here.
+
+- 'AdminLevel'<br/>
+This setting sets the level for admins. By default it is 100.
+
+- 'EnableLog'<br/>
+This setting determines if debug information is logged. Usually you don't need to as the information is not relevant for you. By default the logging is disabled
+
+- 'NoGrindIndestructible'<br/>
+This setting determines if ships that are set as indestructible can be grinded or not. By default the grinding is allowed.
  
 <h1>Motd variables:</h1>
 There are some variables you can use in the text of the motd that will be initialized when the server starts. Currently the following are available:
