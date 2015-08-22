@@ -11,7 +11,7 @@ Domains: command, player, group<br/>
 Each domain has specific actions.<br/>
 <br/>
 Actions:<br/>
-### For 'command'<br/>
+## For 'command'<br/>
 - <b>setlevel</b><br/>
 Sets the needed level for a command to the specified level.<br/>
 Example: /perm command setlevel help 100<br/>
@@ -21,7 +21,7 @@ Creates a hotlist containing all commands and provides information about the nee
 Example: /perm command list roid<br/>
 <br/>
 
-### For 'player'<br/>
+## For 'player'<br/>
 - <b>setlevel</b><br/>
 Sets the level of a player to the specified value. Remind that you have to set useplayerlevel to true otherwise using this won't make any difference.<br/>
 Example: /perm player setlevel MyPlayerName 150<br/>
@@ -73,3 +73,11 @@ Example: /perm group delete mygroup<br/>
 - <b>list</b><br/>
 Creates a hotlist containing all groups and provides information about them. Use a keyword to refine your search<br/>
 Example: /perm group list<br/>
+
+
+## Examples:
+### To permanently elevate a particular player to full Admin
+You will need to use the following commands, to first find the player you wish to elevate (they may have complex name or spaces in their name), and then set their permission level, following by instructing the system to use that number otherwise they will only inherit permissions from their group or default level.
+- /perm player list
+- /perm player setlevel #2 100
+- /perm player useplayerlevel #2 true
