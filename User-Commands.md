@@ -1,5 +1,6 @@
 The following are user commands and are available to all players:
 <table>
+<tr><td><b>/chat {entries}</b></td><td>Shows the chat's history. By default it shows the last 100 entries.</td></tr>
 <tr><td><b>/date</b></td><td>Displays the current date.</td></tr>
 <tr><td><b>/head</b></td><td>Displays your heading.</td></tr>
 <tr><td><b>/head {on|off}</b></td><td>Turn {on} to continue displaying your heading, updating once a second.</td></tr>
