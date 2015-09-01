@@ -17,3 +17,6 @@
 - <a href="Permissions">Permissions</a>
 - <a href="Private-messaging">Private messaging</a>
 - <a href="Message-of-the-day-(motd)-&-server-configuration">Message of the day (motd) & server configuration.</a>
+
+<b>Features:</b>
+- <a href="Hotlists">Hotlists</a><br/>
