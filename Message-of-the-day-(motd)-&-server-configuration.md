@@ -43,8 +43,9 @@ This setting determines if ships that are set as indestructible can be grinded o
  
 <h1>Motd variables:</h1>
 There are some variables you can use in the text of the motd that will be initialized when the server starts. Currently the following are available:
-- %SERVER_NAME% - will be replaced by the server's name
-- %SERVER_PORT% - will be replaced by the server's port
-- %WORLD_NAME% - will be replaced by the loaded world's name
+- %SERVER_NAME% - will be replaced by the server's name.
+- %SERVER_PORT% - will be replaced by the server's port.
+- %WORLD_NAME% - will be replaced by the loaded world's name.
+- %USER_NAME% - will be replaced by the user's own name.
 
 If you have ideas for further variables please let us know.
