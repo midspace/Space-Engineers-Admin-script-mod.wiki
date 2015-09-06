@@ -14,70 +14,71 @@ Actions:<br/>
 ## For 'command'<br/>
 - <b>setlevel</b><br/>
 Sets the needed level for a command to the specified level.<br/>
-Example: /perm command setlevel help 100<br/>
+Example: `/perm command setlevel help 100`<br/>
 <br/>
 - <b>list</b><br/>
 Creates a hotlist containing all commands and provides information about the needed level of the commands. Use a keyword to refine your search<br/>
-Example: /perm command list roid<br/>
+Example: `/perm command list roid`<br/>
 <br/>
 
 ## For 'player'<br/>
 - <b>setlevel</b><br/>
 Sets the level of a player to the specified value. Remind that you have to set useplayerlevel to true otherwise using this won't make any difference.<br/>
-Example: /perm player setlevel MyPlayerName 150<br/>
+Example: `/perm player setlevel MyPlayerName 150`<br/>
 <br/>
 - <b>extend</b><br/>
 Grants the specified player to use the specified command regardless of his level. When a player has extended rights use 'restrict' to restore normal permissions. When a player has restricted rights you can use this command to restore normal permissions.<br/>
-Example: /perm player extend MyPlayerName tp<br/>
+Example: `/perm player extend MyPlayerName tp`<br/>
 -> If the player had normal access to the command, he will be able to use it from now regardless of his level. If the player had restricted access to the command he will have normal access from now.<br/>
 <br/>
 - <b>restrict</b><br/>
 Prevents the specified player from using the specified command regardless of his level. When a player has restricted rights use 'extend' to restore normal permissions. When a player has extended rights you can use this command to restore normal permissions. <br/>
-Example: /perm player restrict MyPlayerName tp<br/>
+Example: `/perm player restrict MyPlayerName tp`<br/>
 -> If the player had normal access to the command, he won't be able to use it any longer regardless of his level. If the player had extended access to the command he will have normal access from now.<br/>
 <br/>
 - <b>useplayerlevel</b><br/>
 If set to true the level of the player will be used. By default it is false.<br/>
-Example: /perm player useplayerlevel MyPlayerName true<br/>
+Example: `/perm player useplayerlevel MyPlayerName true`<br/>
 <br/>
 - <b>list</b><br/>
 Creates a hotlist containing all players and provides information about them. Use a keyword to refine your search
-Example: /perm player list<br/>
+Example: `/perm player list`<br/>
 <br/>
 
 ### For 'group'<br/>
 - <b>setlevel</b><br/>
 Sets the level of a group to the specified value.<br/>
-Example: /perm group setlevel mygroup 150<br/>
+Example: `/perm group setlevel mygroup 150`<br/>
 <br/>
 - <b>setname</b><br/>
 Sets the name of a group to the specified value.<br/>
-Example: /perm group setname mygroup mynewgroupname<br/>
+Example: `/perm group setname mygroup mynewgroupname`<br/>
 <br/>
 - <b>add</b><br/>
 Adds the specified player to the specified group.<br/>
-Example: /perm group add mygroup MyPlayerName<br/>
+Example: `/perm group add mygroup MyPlayerName`<br/>
 <br/>
 - <b>remove</b><br/>
 Removes the specified player from the specified group.<br/>
-Example: /perm group remove mygroup MyPlayerName<br/>
+Example: `/perm group remove mygroup MyPlayerName`<br/>
 <br/>
 - <b>create</b><br/>
 Creates a new group with a specified name and a specified level<br/>
-Example: /perm group create mygroup 150<br/>
+Example: `/perm group create mygroup 150`<br/>
 <br/>
 - <b>delete</b><br/>
 Deletes the specified group.<br/>
-Example: /perm group delete mygroup<br/>
+Example: `/perm group delete mygroup`<br/>
 <br/>
 - <b>list</b><br/>
 Creates a hotlist containing all groups and provides information about them. Use a keyword to refine your search<br/>
-Example: /perm group list<br/>
+Example: `/perm group list`<br/>
 
 
 ## Examples:
 ### To permanently elevate a particular player to full Admin
-You will need to use the following commands, to first find the player you wish to elevate (they may have complex name or spaces in their name), and then set their permission level, following by instructing the system to use that number otherwise they will only inherit permissions from their group or default level.
-- /perm player list
-- /perm player setlevel #2 100
-- /perm player useplayerlevel #2 true
+You will need to use the following commands, to first find the player you wish to elevate (they may have complex name or spaces in their name), and then set their permission level, following by instructing the system to use that number otherwise they will only inherit permissions from their group or default level.<br/>
+`/perm player list`<br/>
+The player you may choose in this example is #3.<br/>
+`/perm player setlevel #3 100`<br/>
+`/perm player useplayerlevel #3 true`
