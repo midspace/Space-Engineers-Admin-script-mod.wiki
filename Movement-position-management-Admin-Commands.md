@@ -140,12 +140,15 @@ or `/tp "Mine Layer" BaseAsteroid`
 <br/>
 
 <b>`/tpx ...`</b><br/>
-The same as using `/tp ...`, except no safety checks are done. You or the specified item will be teleported to the location determined to be as close as possible.
-
+This works the same as `/tp ...`, except it performs no safety checks. You or the specified item will be teleported to the exact location specified.
 
 
 <br/>
-All of these commands include attached rotors, pistons, connectors, and landing gear when teleporting a ship.<br/>
-<b>Note, teleporting of stations attached via landing gear may cause issues.</b><br/>
+<b>Warning:</br><br/>
+* <b>Teleporting of stations attached via landing gear may cause issues.</b><br/>
 <br/>
-It's a good idea to leave your Inertia Dampeners off, as it will try to match your velocity with the target object, so you don't smack into one another if you or the target is already moving.
+
+<b>Notes:</b><br>
+* All of these commands include attached rotors, pistons, connectors, and landing gear when teleporting a ship.
+* It's a good idea to leave your Inertia Dampeners off, as it will try to match your velocity with the target object, so you don't smack into one another if you or the target is already moving.
+* /tp will not teleport an anything outside of a World of restricted size. Use /tpx instead.
