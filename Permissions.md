@@ -82,3 +82,16 @@ You will need to use the following commands, to first find the player you wish t
 The player you may choose in this example is #3.<br/>
 `/perm player setlevel #3 100`<br/>
 `/perm player useplayerlevel #3 true`
+
+### To remove commands from access by regular players
+Utilize the `/perm command setlevel ` command, to raise the required access for a command to 100 so that only Admins can use them.<br/>
+`/perm command setlevel chat 100`<br/>
+`/perm command setlevel date 100`<br/>
+`/perm command setlevel head 100`<br/>
+`/perm command setlevel hello 100`<br/>
+`/perm command setlevel motd 100`<br/>
+`/perm command setlevel pos 100`<br/>
+`/perm  command setlevel status 100`<br/>
+`/perm command setlevel settings 100`<br/>
+`/perm command setlevel time 100`<br/>
+`/perm command setlevel version 100`
