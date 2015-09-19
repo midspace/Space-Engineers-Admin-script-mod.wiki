@@ -18,7 +18,7 @@ A full list of current commands is available in the following pages.
 
 <h3>User chat commands</h3>
 <table>
-<tr><td><a href="User-Commands">User commands</a></td><td>/chat, /date, /head, /head <on|off>, /hello, /pos, /pos <on|off>, /status, /time, /version</td></tr>
+<tr><td><a href="User-Commands">User commands</a></td><td>/chat, /date, /head, /hello, /motd, /pos, /status, /settings, /time, /version</td></tr>
 </table>
 
 <h3>Single player/Admin only chat commands</h3>
