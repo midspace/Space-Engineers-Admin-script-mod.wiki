@@ -32,7 +32,7 @@ Note, this is still in progress and some cubes do not have a correct rotation. S
 Cubes that do not have a match will be removed.<br/>
 Note, this is still in progress and some cubes do not have a correct rotation.<br/>
 Subgrids are not supported as yet (wheels, rotors, pistons).</td></tr>
-<tr><td><b>/switch [power] [prod] [prog] [proj] [timer] [weapon] on/off</b></td><td>Turns globally on/off the selected systems, including of any of following; Power, Production, Programmable Block, Projector, Timer, Weapons.<br/>
+<tr><td><b>/switch [power] [prod] [prog] [proj] [spot] [timer] [weapon] on/off</b></td><td>Turns globally on/off the selected systems, including of any of following; Power, Production, Programmable Block, Projector, Spot lights, Timer, Weapons.<br/>
 <br/>
 Examples:<br/>
 /switch project off<br/>
