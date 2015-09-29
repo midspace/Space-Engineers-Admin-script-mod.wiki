@@ -87,6 +87,7 @@ The player you may choose in this example is #3.<br/>
 
 ### To remove commands from access by regular players
 Utilize the `/perm command setlevel ` command, to raise the required access for a command to 100 so that only Admins can use them.<br/>
+To remove them from Admin access also, use a level higher than your admins like 999.<br/>
 `/perm command setlevel chat 100`<br/>
 `/perm command setlevel date 100`<br/>
 `/perm command setlevel head 100`<br/>
