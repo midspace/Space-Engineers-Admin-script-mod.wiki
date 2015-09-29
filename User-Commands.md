@@ -30,6 +30,10 @@ Turn {on} to continue displaying your position, updating once a second.
 <b>`/settings`</b><br/>
 Will display all current game settings.
 
+<b>`/range`</b><br/>
+Sets a GPS coordinate on the targeted item under the player crosshairs, showing the range.<br/>
+Only items in visible range can be targeted, and the item is not identified.
+
 <b>`/status`</b><br/>
 Displays the current players and steam Ids.
 
