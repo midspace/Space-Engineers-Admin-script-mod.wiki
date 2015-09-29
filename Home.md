@@ -50,6 +50,6 @@ A full list of current commands is available in the following pages.
 <td>Players can send private messages to one another.<br/>
 /msg, @, /tell, @@, @@@, @@@@, @@@@@, @?</td></tr>
 <tr><td><a href="Permissions">Permissions</a></td>
-<td>Access levels can be applied to individual users or groups of users on a server.<br/>
+<td>Access levels can be applied to individual users or groups of users on a server, including disabling commands.<br/>
 /permission, /perm</td></tr>
 </table>
