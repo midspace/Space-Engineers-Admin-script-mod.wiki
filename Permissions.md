@@ -2,6 +2,8 @@ Players and commands have certain levels. A level is a positive number from 0 to
 <br/>
 Moreover custom groups can be created that have a level and members. All members will have the level of the group. If a player is member of several groups he will get the level of the group with the highest level. Furthermore the player himself has a level that must be activated by setting "useplayerlevel" to true, otherwise the group level or, if the player is not member of any group, the default level will be used.<br/>
 <br/>
+Through the setlevel, individual commands can also be disabled and removed from access from either your general players, or all players including admins.
+<br/>
 Additionally you can extend the rights of a specific player for a specific command, i.e. the player will always have access to the command regardless of any levels. The contrary, restrictions of certain commands, is also available.<br/>
 <br/>
 <br/>
