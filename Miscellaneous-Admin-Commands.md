@@ -9,7 +9,7 @@ Provides more detailed information than /id on the object the player is looking 
 Currently more detail is only supplied with asteroids.
 
 <b>`/invisible {on|off}`</b><br/>
-"Turns invisible mode on or off for you only. Other players will still see your shadow, chest thrusters, and held weapons. Automated weapons will still target you.
+Turns invisible mode on or off for you only. Other players will still see your shadow, chest thrusters, and held weapons. Automated weapons will still target you.
 
 <b>`/god {on|off}`</b><br/>
 Turns god mode on or off.
