@@ -39,7 +39,6 @@ Examples:<br/>
 Adds a specified item to the targeted cube in your crosshairs (ore, ingot, or item), {name}, {amount}.<br/>
 Partial names are acceptable as long as they are unique.<br/>
 Other languages work if set before loading world.<br/>
-<br/>
 Examples:<br/>
 `/invinsert ore gold 98.12`<br/>
 `/invins steel plate 25`<br/>
