@@ -31,7 +31,7 @@ Examples:<br/>
   /createroidsphere sphere_3_tricky_layers 3000 3000 3000 2 Stone_01 200 none 180 Stone_01 160 none 140 Stone_01 120 none 100<br/>
 <br/>
   /createroidsphere sphere_layers 8000 8000 8000 2 Stone_01 200 Iron_01 180 Nickel_01 100 Cobalt_01 90 Magnesium_01 80 Silicon_01 70</td></tr>
-<tr><td><b>/roidfill {name} {material}</b></td><td>Fill the specified Asteroid {name} will the {material}. ie,
+<tr><td><b>/roidfill {name} {material}</b></td><td>Fill the specified Asteroid {name} with the {material}, replacing all other materials. ie,
 /roidfill baseasteroid1 gold_01</td></tr>
 <tr><td><b>/roidreplace {name} {material1} {material2}</b></td><td>In Asteroid {name} will replace {material1} with {material2}. ie, 
 /roidreplace baseasteroid1 stone_01 gold_01</td></tr>
