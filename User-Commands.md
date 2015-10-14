@@ -3,19 +3,23 @@ The following are user commands and are available to all players:<br/>
 
 <b>`/chat {entries}`</b><br/>
 Shows the chat's history. By default it shows the last 100 entries.<br/>
+<br/>
 
 <b>`/date`</b><br/>
-Displays the current date.
+Displays the current date.<br/>
+<br/>
 
 <b>`/head`</b><br/>
-Displays your heading.
+Displays your heading.<br/>
+<br/>
 
 <b>`/head {on|off}`</b><br/>
-Turn {on} to continue displaying your heading, updating once a second.
+Turn {on} to continue displaying your heading, updating once a second.<br/>
+<br/>
 
 <b>`/hello`</b><br/>
-A simple Hello World test.
-
+A simple Hello World test.<br/>
+<br/>
 <b>`/help {name}`</b><br/>
 Displays help on the specified command {name}.
 
