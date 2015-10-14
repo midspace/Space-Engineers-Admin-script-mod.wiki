@@ -1,21 +1,21 @@
 The following are Admin only commands for inventory management:<br/>
 <br/>
 
-<b>`/countobjects`</b><br/>
+<b>Command: `/countobjects`</b><br/>
 Counts number of in game floating objects and bodies.<br/>
 <br/>
 
-<b>`/collectobjects {range}`</b><br/>
+<b>Command: `/collectobjects {range}`</b><br/>
 Teleports any floating objects in {range} of the player to the player's location.<br/>
 This is good for collecting any loose ore, debris or components floating around.<br/>
 If you have many floating objects, they will be teleported progressively to prevent them from stacking into the same space, to prevent them from getting stuck and from overwhelming a collector.<br/>
 <br/>
 
-<b>`/pullobjects {range} {speed}`</b><br/>
+<b>Command: `/pullobjects {range} {speed}`</b><br/>
 Draws any floating objects and bodies in {range} to the player at specified {speed}. A negative speed will push objects away. A zero speed will stop objects.<br/>
 <br/>
 
-<b>`/drop {type name|name} {amount}`</b><br/>
+<b>Command: `/drop {type name|name} {amount}`</b><br/>
 Drop a specified item (ore, ingot, or item), {name}, {amount}.<br/>
 Partial names are acceptable as long as they are unique.<br/>
 Other languages work if set before loading world.<br/>
@@ -25,7 +25,7 @@ Examples:<br/>
 `/drop 200mm 10`<br/>
 <br/>
 
-<b>`/invadd {type name|name} {amount}`</b><br/>
+<b>Command: `/invadd {type name|name} {amount}`</b><br/>
 Adds a specified item to your inventory (ore, ingot, or item), {name}, {amount}.<br/>
 Partial names are acceptable as long as they are unique.<br/>
 Other languages work if set before loading world.<br/>
@@ -35,7 +35,7 @@ Examples:<br/>
 `/invadd 200mm 10`<br/>
 <br/>
 
-<b>`/invins {type name|name} {amount}`</b><br/>
+<b>Command: `/invins {type name|name} {amount}`</b><br/>
 Adds a specified item to the targeted cube in your crosshairs (ore, ingot, or item), {name}, {amount}.<br/>
 Partial names are acceptable as long as they are unique.<br/>
 Other languages work if set before loading world.<br/>
@@ -47,5 +47,5 @@ Examples:<br/>
 `/invins 200mm 250`<br/>
 <br/>
 
-<b>`/invclear {#}`</b><br/>
+<b>Command: `/invclear {#}`</b><br/>
 The specified {#} player is cleared of all inventory.<br/>
