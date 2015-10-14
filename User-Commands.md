@@ -1,7 +1,8 @@
-The following are user commands and are available to all players:
+The following are user commands and are available to all players:<br/>
+<br/>
 
 <b>`/chat {entries}`</b><br/>
-Shows the chat's history. By default it shows the last 100 entries.
+Shows the chat's history. By default it shows the last 100 entries.<br/>
 
 <b>`/date`</b><br/>
 Displays the current date.
