@@ -1,49 +1,62 @@
 The following are user commands and are available to all players:<br/>
 <br/>
 
-<b>`/chat {entries}`</b><br/>
+<b>Command: `/chat {entries}`</b><br/>
 Shows the chat's history. By default it shows the last 100 entries.<br/>
 <br/>
 
-<b>`/date`</b><br/>
+<b>Command: `/date`</b><br/>
 Displays the current date.<br/>
 <br/>
 
-<b>`/head`</b><br/>
+<b>Command: `/head`</b><br/>
 Displays your heading.<br/>
 <br/>
 
-<b>`/head {on|off}`</b><br/>
+<b>Command: `/head {on|off}`</b><br/>
 Turn {on} to continue displaying your heading, updating once a second.<br/>
 <br/>
 
-<b>`/hello`</b><br/>
+<b>Command: `/hello`</b><br/>
 A simple Hello World test.<br/>
 <br/>
-<b>`/help {name}`</b><br/>
-Displays help on the specified command {name}.
 
-<b>`/motd`</b><br/>
-Displays the message of the day.
+<b>Command: `/help {name}`</b><br/>
+Displays help on the specified command {name}.<br/>
+<br/>
 
-<b>`/pos`</b><br/>
-Displays your position.
+<b>Command: `/motd`</b><br/>
+Displays the message of the day.<br/>
+<br/>
 
-<b>`/pos {on|off}`</b><br/>
-Turn {on} to continue displaying your position, updating once a second.
+<b>Command: `/pos`</b><br/>
+Displays your position.<br/>
+<br/>
 
-<b>`/settings`</b><br/>
-Will display all current game settings.
+<b>Command: `/pos {on|off}`</b><br/>
+Turn {on} to continue displaying your position, updating once a second.<br/>
+<br/>
 
-<b>`/range`</b><br/>
+<b>Command: `/settings`</b><br/>
+Will display all current game settings.<br/>
+<br/>
+
+<b>Command: `/range`</b><br/>
 Sets a GPS coordinate on the targeted item under the player crosshairs, showing the range.<br/>
-Only items in visible range can be targeted, and the item is not identified.
+Only items in visible range can be targeted, and the item is not identified.<br/>
+<br/>
 
-<b>`/status`</b><br/>
-Displays the current players and steam Ids.
+<b>Command: `/status`</b><br/>
+Displays the current players and steam Ids.<br/>
+<br/>
 
-<b>`/time`</b><br/>
-Displays the current time.
+<b>Command: `/time`</b><br/>
+Displays the current time.<br/>
+<br/>
 
-<b>`/version`</b><br/>
-Displays the game version number.
+<b>Command: `/version`</b><br/>
+Displays the game version number.<br/>
+<br/>
+
+<b>Note:</b> Individual commands can be disabled by your game Server Administrator on a Dedicated Server and thus may not be available to all players.<br/>
+See the [Permissions](https://github.com/midspace/Space-Engineers-Admin-script-mod/wiki/Permissions) page for details on how to do this.
