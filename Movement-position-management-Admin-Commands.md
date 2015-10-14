@@ -1,54 +1,65 @@
-The following are Admin only commands for movement/position management:
+The following are Admin only commands for movement/position management:<br/>
+<br/>
 
-<b>`/back`</b><br/>
-Teleports you back to your previous location.
+<b>Command: `/back`</b><br/>
+Teleports you back to your previous location.<br/>
+<br/>
 
-<b>`/j {Distance}`</b><br/>
+<b>Command: `/j {Distance}`</b><br/>
 Jump player or piloted ship +{Distance} forward or -{Distance} Backward. (A simpler version of /to).<br/>
-Think of it as a personal FTL drive!
+Think of it as a personal FTL drive!<br/>
+<br/>
 
-<b>`/setvector {X} {Y} {Z}`</b><br/>
-Set player or piloted ship flying on the specified vector {X Y Z}
+<b>Command: `/setvector {X} {Y} {Z}`</b><br/>
+Set player or piloted ship flying on the specified vector {X Y Z}<br/>
+<br/>
 
-<b>`/speed {#}`</b><br/>
-Set player or piloted ship flying forward at the specified {#} speed m/s. All other vectors are reset. Spin is not reset.
+<b>Command: `/speed {#}`</b><br/>
+Set player or piloted ship flying forward at the specified {#} speed m/s. All other vectors are reset. Spin is not reset.<br/>
+<br/>
 
-<b>`/flyto {X} {Y} {Z} {Velocity}`</b><br/>
-Sends player or piloted ship flying to position {X Y Z} at speed {Velocity}
+<b>Command: `/flyto {X} {Y} {Z} {Velocity}`</b><br/>
+Sends player or piloted ship flying to position {X Y Z} at speed {Velocity}<br/>
+<br/>
 
-<b>`/to {X} {Y} {Z}`</b><br/>
+<b>Command: `/to {X} {Y} {Z}`</b><br/>
 Teleport Offset a player or piloted ship, thus moving them by the specified values {X Y Z}.<br/>
 -X = Left<br/>
 +X = Right<br/>
 -Y = Down<br/>
 +Y = Up<br/>
 -Z = Forward<br/>
-+Z = Backward
-
-<b>`/tps {#}`</b><br/>
-Teleport player to the specified ship {#}. (does not teleport ship to ship)<br/>
-This is a same as using `/tp S{#}`
-
-<b>`/tpp {#}`</b><br/>
-Teleport you to the specified player {#}.<br/>
-This is a same as using `/tp C{#}`
-
-<b>`/tpfav {name}`</b><br/>
-Teleport player or piloted ship to the previously saved location named {name}.
-
-<b>`/tpsave {name}`</b><br/>
-Saves the current position under the {name} for later teleporting to with command /tpfav.
-All position information is saved on the Client computer.
-
-<b>`/tpdel {name}`</b><br/>
-Delete the previously saved location named {name}.
-
-<b>`/tplist {filter}`</b><br/>
-List the current favorite save points. Optional {filter} to refine your search name.
-
++Z = Backward<br/>
 <br/>
 
-<b>`/tp ...`</b><br/>
+<b>Command: `/tps {#}`</b><br/>
+Teleport player to the specified ship {#}. (does not teleport ship to ship)<br/>
+This is a same as using `/tp S{#}`<br/>
+<br/>
+
+<b>Command: `/tpp {#}`</b><br/>
+Teleport you to the specified player {#}.<br/>
+This is a same as using `/tp C{#}`<br/>
+<br/>
+
+<b>Command: `/tpfav {name}`</b><br/>
+Teleport player or piloted ship to the previously saved location named {name}.<br/>
+<br/>
+
+<b>Command: `/tpsave {name}`</b><br/>
+Saves the current position under the {name} for later teleporting to with command /tpfav.
+All position information is saved on the Client computer.<br/>
+<br/>
+
+<b>Command: `/tpdel {name}`</b><br/>
+Delete the previously saved location named {name}.<br/>
+<br/>
+
+<b>Command: `/tplist {filter}`</b><br/>
+List the current favorite save points. Optional {filter} to refine your search name.<br/>
+<br/>
+
+<b>Command: `/tp ...`</b><br/>
 Teleport is a generic command which accepts multiple types of inputs which will teleport a player or piloted ship safely:<br/>
 
 <b>`/tp {X} {Y} {Z}`</b><br/>
@@ -139,11 +150,10 @@ or `/tp "Mine Layer" BaseAsteroid`
 
 <br/>
 
-<b>`/tpx ...`</b><br/>
-This works the same as `/tp ...`, except it performs no safety checks. You or the specified item will be teleported to the exact location specified.
-
-
+<b>Command: `/tpx ...`</b><br/>
+This works the same as `/tp ...`, except it performs no safety checks. You or the specified item will be teleported to the exact location specified.<br/>
 <br/>
+
 <b>Warning:</br><br/>
 * <b>Teleporting of stations attached via landing gear may cause issues.</b><br/>
 <br/>
