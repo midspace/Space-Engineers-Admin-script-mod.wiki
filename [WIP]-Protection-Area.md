@@ -12,8 +12,6 @@ Furthermore a ship that is inside a protection area cannot be damaged in any way
 If you find any bugs concerning the logic of protection areas or if you have other request, please let us know.
 
 _Planned Features:_
-- Invert protection areas: Protection areas will be considered as pvp-areas and everything else will be safe
-- Enable/Disable protection areas: enable or disable this feature
 - More messages: Improve the feedback in certain cases e.g. if a player is not allowed to grid a block 
 
 _Won't fix (things we cannot do at the moment):_
@@ -44,6 +42,16 @@ Example: `/pa remove Safezone`<br/>
 
 `/protectionarea list`<br/>
 Lists all protection areas.<br/>
+
+`/protectionarea config <setting> <value>`<br/>
+Sets the specified setting to the given value.<br/>
+Example: `/pa cfg invert true`
+
+Settings:<br/>
+- `invert`<br/>
+    Inverts the protection so that everything is protected but objects inside protection areas.<br/>
+- `enable`<br/>
+    Enables or disables the whole protection.<br/>
 
 Alias: `/pa`<br/>
 We know that '/protectionarea' is a bit long. Just use '/pa' instead and be happy!
