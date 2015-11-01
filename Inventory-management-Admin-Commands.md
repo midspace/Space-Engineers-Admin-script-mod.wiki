@@ -36,7 +36,7 @@ Examples:<br/>
 <br/>
 
 <b>Command: `/invins {type name|name} {amount}`</b><br/>
-Adds a specified item to the targeted cube in your crosshairs (ore, ingot, or item), {name}, {amount}.<br/>
+Adds a specified item to the targeted player, backpack, cube in your crosshairs (ore, ingot, or item), {name}, {amount}.<br/>
 Partial names are acceptable as long as they are unique.<br/>
 Other languages work if set before loading world.<br/>
 Examples:<br/>
