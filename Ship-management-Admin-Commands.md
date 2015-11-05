@@ -30,8 +30,8 @@ Examples:<br/>
 `/destruct off largeship 4867`<br/>
 <br/>
 
-<b>Command: `/pasteprefab {#}`</b><br/>
-Pastes the specified {#} prefab from clipboard (Works only in Creative mode, ignores disabled Copy/Paste.)<br/>
+<b>~~Command: `/pasteprefab {#}`~~</b><br/>
+~~Pastes the specified {#} prefab from clipboard (Works only in Creative mode, ignores disabled Copy/Paste.)~~<br/>
 <br/>
 
 <b>Command: `/listships {filter}`</b><br/>
