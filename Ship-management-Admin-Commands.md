@@ -46,26 +46,32 @@ Optional {filter} to refine your search by ship name or antenna/beacon name.<br/
 
 <b>Command: `/stop {#}`</b><br/>
 Stops the specified {#} ship. Turns on dampeners, and initiates thrusters. Unpowered ships will also stop. Includes attached rotors and pistons!<br/>
+Works on a specific {#} ship, or the targeted ship in the player crosshairs.<br/>
 <br/>
 
 <b>Command: `/off {#}`</b><br/>
 Turns off all reactor and battery power in the specified {#} ship.<br/>
+Works on a specific {#} ship, or the targeted ship in the player crosshairs.<br/>
 <br/>
 
 <b>Command: `/on {#}`</b><br/>
 Turns on all reactor and battery power in the specified {#} ship.<br/>
+Works on a specific {#} ship, or the targeted ship in the player crosshairs.<br/>
 <br/>
 
 <b>Command: `/claim {#}`</b><br/>
 Claims ownership of the {#} specified ship. All own-able blocks are transferred to you.<br/>
+Works on a specific {#} ship, or the targeted ship in the player crosshairs.<br/>
 <br/>
 
 <b>Command: `/revoke {#}`</b><br/>
 Removes ownership of all cubes in specified {#} ship.<br/>
+Works on a specific {#} ship, or the targeted ship in the player crosshairs.<br/>
 <br/>
 
 <b>Command: `/share{#}`</b><br/>
 Share ownership of the <#> specified ship to All, without removing the original owner.<br/>
+Works on a specific {#} ship, or the targeted ship in the player crosshairs.<br/>
 <br/>
 
 <b>Command: `/scaledown {#}`</b><br/>
