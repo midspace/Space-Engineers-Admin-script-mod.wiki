@@ -14,6 +14,14 @@ Add the specified {#} prefab. Spawns the specified prefab ship directly in front
 Add the specified {#} prefab as an un-built ship. Spawns the specified a ship 2m directly in front of player.<br/>
 <br/>
 
+<b>Command: `/cuberenumber <name>`</b><br/>
+Renumbers the custom names of terminal blocks. Use '*' for wildcards.<br/>
+<br/>
+
+<b>Command: `/cuberename <name>`</b><br/>
+Renames and renumbers the custom names of terminal blocks back to their original. Use '*' for wildcards.<br/>
+<br/>
+
 <b>Command: `/deleteship {#}`</b><br/>
 Deletes the specified {#} ship, or the ship in the player crosshairs.<br/>
 Examples:<br/>
