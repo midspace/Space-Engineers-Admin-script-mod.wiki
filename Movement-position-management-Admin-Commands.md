@@ -5,7 +5,7 @@ The following are Admin only commands for movement/position management:<br/>
 Teleports you back to your previous location.<br/>
 <br/>
 
-<b>Command: `/j {Distance}`</b><br/>
+<b>Command: `/jump {Distance}` or `/j`</b><br/>
 Jump player or piloted ship +{Distance} forward or -{Distance} Backward. (A simpler version of /to).<br/>
 Think of it as a personal FTL drive!<br/>
 <br/>
