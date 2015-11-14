@@ -64,6 +64,10 @@ Claims ownership of the {#} specified ship. All own-able blocks are transferred 
 Removes ownership of all cubes in specified {#} ship.<br/>
 <br/>
 
+<b>Command: `/share{#}`</b><br/>
+Share ownership of the <#> specified ship to All, without removing the original owner.<br/>
+<br/>
+
 <b>Command: `/scaledown {#}`</b><br/>
 Converts a large ship into a small ship, also converts all cubes to small.<br/>
 Cubes that do not have a match will be removed.<br/>
