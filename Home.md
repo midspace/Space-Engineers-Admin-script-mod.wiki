@@ -18,7 +18,7 @@ A full list of current commands is available in the following pages.
 
 <h3>User chat commands</h3>
 <table>
-<tr><td><a href="User-Commands">User commands</a></td><td>/chat, /date, /head, /hello, /motd, /pos, /status, /settings, /time, /version</td></tr>
+<tr><td><a href="User-Commands">User commands</a></td><td>/chat, /date, /head, /hello, /motd, /pos, /savetoolbar, /status, /settings, /time, /version</td></tr>
 </table>
 
 <h3>Single player/Admin only chat commands</h3>
@@ -30,7 +30,7 @@ A full list of current commands is available in the following pages.
 <tr><td><a href="Inventory-management-Admin-Commands">Inventory management Admin</a></td>
 <td>/countobjects, /pullobjects, /collectobjects, /drop, /invadd, /invins, /invinsert, /invclear</td></tr>
 <tr><td><a href="Ship-management-Admin-Commands">Ship management Admin</a></td>
-<td>/listprefabs, /addprefab, /addwireframe, /pasteprefab, /listships, /listships2, /stop, /off, /on, /claim, /revoke, /deleteship, /scaledown, /scaleup</td></tr>
+<td>/listprefabs, /addprefab, /addwireframe, /pasteprefab, /listships, /listships2, /stop, /off, /on, /claim, /revoke, /share, /deleteship, /scaledown, /scaleup, /cuberenumber, /cuberename</td></tr>
 <tr><td><a href="Faction-management-Admin-Commands">Faction management Admin</a></td>
 <td>/fd, /fj, /fk, /fr, /fp</td></tr>
 <tr><td><a href="Asteroid-management-Admin-Commands">Asteroid management Admin</a></td>
