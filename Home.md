@@ -32,7 +32,7 @@ A full list of current commands is available in the following pages.
 <tr><td><a href="Ship-management-Admin-Commands">Ship management Admin</a></td>
 <td>/listprefabs, /addprefab, /addwireframe, /pasteprefab, /listships, /listships2, /stop, /off, /on, /claim, /revoke, /share, /deleteship, /scaledown, /scaleup, /cuberenumber, /cuberename</td></tr>
 <tr><td><a href="Faction-management-Admin-Commands">Faction management Admin</a></td>
-<td>/fd, /fj, /fk, /fr, /fp</td></tr>
+<td>/fd, /fj, /fk, /fr, /fp, /fa</td></tr>
 <tr><td><a href="Asteroid-management-Admin-Commands">Asteroid management Admin</a></td>
 <td>/listasteroids, /listplanets, /rotateroid, /createroid, /createroidsphere, /listvoxels, /addvoxel, /scanore</td></tr>
 <tr><td><a href="Session-management-Admin-Commands">Session management Admin</a></td>
