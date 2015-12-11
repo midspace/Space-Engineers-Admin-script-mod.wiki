@@ -3,13 +3,13 @@ _**NOTE: This feature is considered as work in progress. We won't be responsible
 ***
 
 # Introduction: Protection Areas
-Protection areas are our "anti grief solution". Within such an area only players who own at least one block on a ship/station that is located inside a protection area is allowed to modify it. This means that you can grind block of a ship only if you own one block of that ship already. Ships that are owned by nobody can be modified by anyone. Also only players who own a block on the grid are allowed to add blocks.
+Protection areas are our "anti grief solution". If a ship/station is inside a protection area, only players who own at least one block of that ship/station are allowed to modify it. This means that you can grind block of a ship only if you own one block of that ship already. Ships that are owned by nobody can be modified by anyone. The same rule applies for adding blocks.
 
-If a block is not fully built yet and someone finishes it who does not have the right to modify the grid, the ownership will be transferred to the owner of the most blocks on the ship. Unfortunately we cannot know for what reason the ownership changes which leads to the fact that inside protection areas you cannot transfer the ownership of a block to a player who does not already own a block on that ship.
+If a block is not fully built yet, someone finishes it and he does not have the right to modify the grid, the ownership will be transferred to the owner of the most blocks on the ship. Unfortunately we cannot know for what reason the ownership changes which leads to the fact that inside protection areas you cannot transfer the ownership of a block to a player who does not already own a block on that ship.
 
 Furthermore a ship that is inside a protection area cannot be damaged in any way but grinding.
 
-If you find any bugs concerning the logic of protection areas or if you have other request, please let us know.
+If you find any bugs concerning the logic of protection areas or if you have other requests, please let us know.
 
 _Planned Features:_
 - More messages: Improve the feedback in certain cases e.g. if a player is not allowed to grid a block 
