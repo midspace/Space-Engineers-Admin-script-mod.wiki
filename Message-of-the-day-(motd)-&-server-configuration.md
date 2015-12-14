@@ -39,7 +39,9 @@ This setting sets the level for admins. By default it is 100.
 This setting determines if debug information is logged. Usually you don't need to as the information is not relevant for you. By default the logging is disabled
 
 - 'NoGrindIndestructible'<br/>
-This setting determines if ships that are set as indestructible can be grinded or not. By default the grinding is allowed.
+This setting determines if ships that are set as indestructible can be grinded or not. By default the grinding is allowed.<br/>
+Example: `/config ngi true`<br/>
+
  
 <h1>Motd variables:</h1>
 There are some variables you can use in the text of the motd that will be initialized when the server starts. Currently the following are available:
