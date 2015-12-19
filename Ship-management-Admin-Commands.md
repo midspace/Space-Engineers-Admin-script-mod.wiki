@@ -14,6 +14,11 @@ Add the specified {#} prefab. Spawns the specified prefab ship directly in front
 Add the specified {#} prefab as an un-built ship. Spawns the specified a ship 2m directly in front of player.<br/>
 <br/>
 
+<b>Command: `/adddrone {#}` or `/addpirate {#}`</b><br/>
+Add the specified {#} prefab as a pirate owned and controlled ship. Spawns the specified a ship 2m directly in front of player. If the prefab is configured with a programmable block and timer, these will run any logic.<br/>
+example: `/adddrone assailant_mk.1`<br/>
+<br/>
+
 <b>Command: `/cuberenumber <name>`</b><br/>
 Renumbers the custom names of terminal blocks. Use '*' for wildcards.<br/>
 <br/>
