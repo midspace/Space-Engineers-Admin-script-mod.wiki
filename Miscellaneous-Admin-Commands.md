@@ -38,4 +38,11 @@ Examples:<br/>
 
 <b>Command: `/stopall {range}`</b><br/>
 Stops all motion of everything in the specified {range}.<br/>
-A default range of 100m will be used if a value is not specified.
+A default range of 100m will be used if a value is not specified.<br/>
+<br/>
+
+<b>Command: `/suntrack`</b><br/>
+Displays the track of a moving sun by creating 20 GPS coordinates. Each coordinate is placed at 1/20 of the time it takes for the sun to orbit.<br/>
+Additional GPS coordinates are placed from the observation point, and along the axis of rotation to indicate exactly along where a sun rotates.<br/>
+Note, that the calculation that Keen uses for the sun creates an elliptical orbit, not a circular orbit. As a result you will see the GPS coordinates bunch up on two sides, and space out on adjacent sides. The sun's movement will slow and speed up during these parts of its orbital movement.
+
