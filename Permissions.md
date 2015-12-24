@@ -18,6 +18,9 @@ Actions:<br/>
 Sets the needed level for a command to the specified level.<br/>
 Example: `/perm command setlevel help 100`<br/>
 <br/>
+To remove access to all players use the word `none`.<br/>
+Example: `/perm command setlevel motd none`<br/>
+<br/>
 - <b>list</b><br/>
 Creates a hotlist containing all commands and provides information about the needed level of the commands. Use a keyword to refine your search<br/>
 Example: `/perm command list roid`<br/>
@@ -87,7 +90,6 @@ The player you may choose in this example is #3.<br/>
 
 ### To remove commands from access by regular players
 Utilize the `/perm command setlevel ` command, to raise the required access for a command to 100 so that only Admins can use them.<br/>
-To remove them from Admin access also, use a level higher than your admins like 999.<br/>
 `/perm command setlevel chat 100`<br/>
 `/perm command setlevel date 100`<br/>
 `/perm command setlevel head 100`<br/>
@@ -98,3 +100,6 @@ To remove them from Admin access also, use a level higher than your admins like 
 `/perm command setlevel settings 100`<br/>
 `/perm command setlevel time 100`<br/>
 `/perm command setlevel version 100`
+
+To remove them from Admin access also, use the word `none` instead of the level.<br/>
+Example: `/perm command setlevel motd none`
