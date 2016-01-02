@@ -9,6 +9,11 @@ List in-game asteroids. Optional {filter} to refine your search by name.<br/>
 List in-game planets. Optional {filter} to refine your search by name.<br/>
 <br/>
 
+<b>Command: `/deleteplanet {filter}` or `/delplanet {filter}`</b><br/>
+Deletes the targeted planet.<br/>
+Optional filter to delete the specified planet by hotlist <#> or name.<br/>
+<br/>
+
 <b>Command: `/rotateroid {name} {yaw} {pitch} {roll}`</b><br/>
 Rotates the specified Asteroid {name} about {yaw} {pitch} {roll}.<br/>
 Examples:<br/>
