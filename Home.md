@@ -36,7 +36,7 @@ A full list of current commands is available in the following pages.
 <tr><td><a href="Asteroid-management-Admin-Commands">Asteroid management Admin</a></td>
 <td>/listasteroids, /listplanets, /deleteplanet, /rotateroid, /createroid, /createroidsphere, /listvoxels, /addvoxel, /scanore</td></tr>
 <tr><td><a href="Session-management-Admin-Commands">Session management Admin</a></td>
-<td>/copypaste, /creative, /spectator, /weapons</td></tr>
+<td>/copypaste, /creative, /spectator, /weapons, /cyberhounds, /spiders</td></tr>
 <tr><td><a href="Miscellaneous-Admin-Commands">Miscellaneous Admin</a></td>
 <td>/id, /detail, /bomb, /meteor, /save, /stopall, /suntrack</td></tr>
 </table>
