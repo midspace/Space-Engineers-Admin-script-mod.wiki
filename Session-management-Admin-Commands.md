@@ -55,6 +55,20 @@ Examples:<br/>
 `/weapons on private`<br/>
 <br/>
 
+<b>Command: `/cyberhounds {on|off}` or `/cyberhound {on|off}` or `/hounds {on|off}` or `/hound {on|off}`</b><br/>
+Turns Cyber Hounds on or off for all players.<br/>
+This works on Single player, as well as Multiplayer.<br/>
+Examples:<br/>
+`/hounds off`<br/>
+<br/>
+
+<b>Command: `/spiders {on|off}` or `/spider {on|off}`</b><br/>
+Turns Spiders on or off for all players.<br/>
+This works on Single player, as well as Multiplayer.<br/>
+Examples:<br/>
+`/spiders off`<br/>
+<br/>
+
 <b>Final Notes:</b><br/>
 It will say "<B>Server</B> Creative On" if you set a session command globally or "Creative On" when set privately.
 
