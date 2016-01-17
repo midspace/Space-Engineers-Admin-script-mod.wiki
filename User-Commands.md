@@ -59,9 +59,5 @@ Displays the current players and steam Ids.<br/>
 Displays the current time.<br/>
 <br/>
 
-<b>Command: `/version`</b><br/>
-Displays the game version number.<br/>
-<br/>
-
 <b>Note:</b> Individual commands can be disabled by your game Server Administrator on a Dedicated Server and thus may not be available to all players.<br/>
 See the [Permissions](https://github.com/midspace/Space-Engineers-Admin-script-mod/wiki/Permissions) page for details on how to do this.
