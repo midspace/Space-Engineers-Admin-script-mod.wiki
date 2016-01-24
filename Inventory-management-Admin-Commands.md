@@ -50,3 +50,8 @@ Examples:<br/>
 <b>Command: `/invclear {#}`</b><br/>
 All inventory of the specified {#} player will be deleted.<br/>
 This is good for either dumping your own inventory because you are creating a scenario and don't want to drop it in space, or you have a player on a server who is trolling other players with weapons, grinders. You can delete all their inventory without having to hurt the player more directly.<br/>
+This can be used in conjunction with the `/status` command to provide a hotlist number for the specifc player.<br/>
+Examples:<br/>
+`/invclear Screaming Angels`<br/>
+`/status`<br/>
+`/invclear #3`<br/>
