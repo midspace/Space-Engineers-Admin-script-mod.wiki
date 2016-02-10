@@ -44,5 +44,8 @@ A default range of 100m will be used if a value is not specified.<br/>
 <b>Command: `/suntrack`</b><br/>
 Displays the track of a moving sun by creating 20 GPS coordinates. Each coordinate is placed at 1/20 of the time it takes for the sun to orbit, and includes the time information.<br/>
 Additional GPS coordinates are placed from the observation point, and along the axis of rotation to indicate exactly along where a sun rotates.<br/>
-Note, that the calculation that Keen uses for the sun creates an elliptical orbit, not a circular orbit. As a result you will see the GPS coordinates bunch up on two sides, and space out on adjacent sides. The sun's movement will slow and speed up during these parts of its orbital movement.
-
+Note, that the calculation that Keen uses for the sun creates an elliptical orbit, not a circular orbit. As a result you will see the GPS coordinates bunch up on two sides, and space out on adjacent sides. The sun's movement will slow and speed up during these parts of its orbital movement.<br/>
+Examples:<br/>
+`/suntrack` - will create the default 20 points.<br/>
+`/suntrack 4` - will create with 4 points at the cardinal directions.<br/>
+`/suntrack clear` - will clear the points that have been created.<br/>
