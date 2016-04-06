@@ -20,6 +20,7 @@ Turns creative mode on or off for all players. Add the word "private" for you on
 This works on Single player, as well as Multiplayer.<br/>
 Note that the game mode listed in the game Lobby screen where players see your server to join it, this will not change.<br/>
 <b>Notes:</b><br/>
+Turning Creative private on in a multiplayer game is not officially supported by the game. It can have unintended side effects. We have no control over these effects. To fix these side effects you must leave and rejoin the multiplayer game.<br/>
 On a Listen Server Hosted game, if the "Private" setting is used in Multiplayer anyone connecting after making a change will also inherit them.<br/>
 On a dedicated server with the "Private" setting on, you can:<br/>
 * drop single blocks at any range, however they will only have 1% construction even though they appear 100% to you.<br/>
