@@ -42,22 +42,22 @@ Teleport you to the specified player {#}.<br/>
 This is a same as using `/tp C{#}`<br/>
 <br/>
 
-<b>Command: `/tpfav {name}`</b><br/>
+~~<b>Command: `/tpfav {name}`</b><br/>
 Teleport player or piloted ship to the previously saved location named {name}.<br/>
-<br/>
+<br/>~~
 
-<b>Command: `/tpsave {name}`</b><br/>
+~~<b>Command: `/tpsave {name}`</b><br/>
 Saves the current position under the {name} for later teleporting to with command /tpfav.
 All position information is saved on the Client computer.<br/>
-<br/>
+<br/>~~
 
-<b>Command: `/tpdel {name}`</b><br/>
+~~<b>Command: `/tpdel {name}`</b><br/>
 Delete the previously saved location named {name}.<br/>
-<br/>
+<br/>~~
 
-<b>Command: `/tplist {filter}`</b><br/>
+~~<b>Command: `/tplist {filter}`</b><br/>
 List the current favorite save points. Optional {filter} to refine your search name.<br/>
-<br/>
+<br/>~~
 
 <b>Command: `/tp ...`</b><br/>
 Teleport is a generic command which accepts multiple types of inputs which will teleport a player or piloted ship safely:<br/>
