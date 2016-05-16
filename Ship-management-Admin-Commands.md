@@ -27,7 +27,7 @@ Renumbers the custom names of terminal blocks. Use '*' for wildcards.<br/>
 Renames and renumbers the custom names of terminal blocks back to their original. Use '*' for wildcards.<br/>
 <br/>
 
-<b>Command: `/deleteship {#}`</b><br/>
+<b>Command: `/deleteship {#}`</b> or <b>`/delship {#}`</b><br/>
 Deletes the specified {#} ship, or the ship in the player crosshairs.<br/>
 Examples:<br/>
 `/deleteship Largeship 1234`<br/>
