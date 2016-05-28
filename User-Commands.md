@@ -37,9 +37,10 @@ Displays your position.<br/>
 Turn {on} to continue displaying your position, updating once a second.<br/>
 <br/>
 
-<b>Command: `/savetoolbar` or `/savecockpit`</b><br/>
-In multiplayer, will save the toolbar in the current cockpit. This will allow it to persist without the need to build from a blueprint.<br/>
-Note: You must be inside of the cockpit (or remote cube), and you must own the cockpit (or not be owned at all).<br/>
+Removed as of 1.136, as it is now supported in game.<br/>
+~~<b>Command: `/savetoolbar` or `/savecockpit`</b>~~<br/>
+~~In multiplayer, will save the toolbar in the current cockpit. This will allow it to persist without the need to build from a blueprint.~~<br/>
+~~Note: You must be inside of the cockpit (or remote cube), and you must own the cockpit (or not be owned at all).~~<br/>
 <br/>
 
 <b>Command: `/settings`</b><br/>
