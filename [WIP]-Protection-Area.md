@@ -52,6 +52,7 @@ Settings:<br/>
     Inverts the protection so that everything is protected but objects inside protection areas.<br/>
 - `enable`<br/>
     Enables or disables the whole protection.<br/>
+Example: `/pa cfg enable true`
 
 Alias: `/pa`<br/>
 We know that '/protectionarea' is a bit long. Just use '/pa' instead and be happy!
