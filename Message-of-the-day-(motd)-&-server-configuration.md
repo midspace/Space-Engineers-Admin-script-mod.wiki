@@ -4,13 +4,13 @@ On the first start your server will create two files. One is a config file (it's
 Configuration files will be stored in the following locations.
 
 Single player and privately hosted games:
-%AppData%\SpaceEngineers\Storage\316190120.sbm_midspace.adminscripts
+`%AppData%\SpaceEngineers\Storage\316190120.sbm_midspace.adminscripts`
 
 Dedicated Server:
-%AppData%\SpaceEngineersDedicated\Storage\316190120.sbm_midspace.adminscripts
+`%AppData%\SpaceEngineersDedicated\Storage\316190120.sbm_midspace.adminscripts`
 
 Dedicated Server service are stored under name of the Service instance:
-C:\ProgramData\SpaceEngineersDedicated\{ServiceName}\Storage\316190120.sbm_midspace.adminscripts
+`C:\ProgramData\SpaceEngineersDedicated\{ServiceName}\Storage\316190120.sbm_midspace.adminscripts`
  
 <h1>Configuration:</h1>
 The other file contains the server configuration. The file is XML based, for learning how to use XML please visit http://www.w3schools.com/xml/. The server configuration contains several settings and we might add some more later. Currently it contains the following:
@@ -45,9 +45,9 @@ Example: `/config ngi true`<br/>
  
 <h1>Motd variables:</h1>
 There are some variables you can use in the text of the motd that will be initialized when the server starts. Currently the following are available:
-- %SERVER_NAME% - will be replaced by the server's name.
-- %SERVER_PORT% - will be replaced by the server's port.
-- %WORLD_NAME% - will be replaced by the loaded world's name.
-- %USER_NAME% - will be replaced by the user's own name.
+- `%SERVER_NAME%` - will be replaced by the server's name.
+- `%SERVER_PORT%` - will be replaced by the server's port.
+- `%WORLD_NAME%` - will be replaced by the loaded world's name.
+- `%USER_NAME%` - will be replaced by the user's own name.
 
 If you have ideas for further variables please let us know.
