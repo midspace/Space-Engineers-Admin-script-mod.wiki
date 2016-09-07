@@ -19,6 +19,7 @@ Examples:<br/>
 Turns creative mode on or off for all players. Add the word "private" for you only.<br/>
 This works on Single player, as well as Multiplayer.<br/>
 Note that the game mode listed in the game Lobby screen where players see your server to join it, this will not change.<br/>
+<b>NOTE: This can now be achieved in game use the Space Master functionality accessed only by Admins using ALT-F10. It is far more stable than using this command. This command is been maintained because it still provides a quick way of changing the mode for the entire game without having to exit to the main menu.</b><br/>
 <b>Notes:</b><br/>
 Turning Creative private on in a multiplayer game is not officially supported by the game. It can have unintended side effects. We have no control over these effects. To fix these side effects you must leave and rejoin the multiplayer game.<br/>
 On a Listen Server Hosted game, if the "Private" setting is used in Multiplayer anyone connecting after making a change will also inherit them.<br/>
