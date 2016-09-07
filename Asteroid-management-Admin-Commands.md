@@ -23,6 +23,7 @@ Examples:<br/>
 <b>Command: `/createroid {X} {Y} {Z} {Size} {Name}`</b><br/>
 Creates an empty Asteroid space at location {X,Y,Z} of cubic {Size}. The size must be multiple of 64.<br/>
 This empty Voxel space is so that you may fill it using the Voxel Hands.<br/>
+<b>NOTE: This can now be done with game's Spawn menu. Press `SHIFT F10` and select `Empty Voxel Map`, then spawn at your preferred location.</b><br/>
 <br/>
 
 <b>Command: `/createroidsphere {Name} {X} {Y} {Z} {Parts} {Material} {Diameter}`</b><br/>
