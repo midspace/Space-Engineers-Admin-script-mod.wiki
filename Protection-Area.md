@@ -1,7 +1,3 @@
-_**NOTE: This feature is considered as work in progress. We won't be responsible for any damage that might occur even if your ship is inside a protection area.**_
-
-***
-
 # Introduction: Protection Areas
 Protection areas are our "anti grief solution". If a ship/station is inside a protection area, only players who own at least one block of that ship/station are allowed to modify it. This means that you can grind block of a ship only if you own one block of that ship already. Ships that are owned by nobody can be modified by anyone. The same rule applies for adding blocks.
 
