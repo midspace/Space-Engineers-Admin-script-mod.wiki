@@ -17,7 +17,7 @@
 - <a href="Message-of-the-day-(motd)-&-server-configuration">Message of the day (motd) & server configuration.</a>
 - <a href="Permissions">Permissions</a>
 - <a href="Private-messaging">Private messaging</a>
-- <a href="[WIP]-Protection-Area">[WIP] Protection Area</a>
+- <a href="Protection-Area">Protection Area</a>
 
 <b>Features:</b>
 - <a href="Hotlists">Hotlists</a><br/>
