@@ -35,7 +35,7 @@ Examples:<br/>
 `/deleteship #23`<br/>
 <br/>
 
-<b>Command: `/destructable On|Off {#}`</b> or <b>`/destruct On|Off {#}`</b><br/>
+<b>Command: `/destructible On|Off {#}`</b> or <b>`/destruct On|Off {#}`</b><br/>
 Set the specified {#} ship as destructible or indestructible, or the ship targeted in the player crosshairs. Ship will be removed and regenerated to apply the setting.<br/>
 Examples:<br/>
 `/destruct On #1234`<br/>
