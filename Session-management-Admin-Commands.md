@@ -57,11 +57,11 @@ Examples:<br/>
 `/weapons on private`<br/>
 <br/>
 
-<b>Command: `/cyberhounds {on|off}` or `/cyberhound {on|off}` or `/hounds {on|off}` or `/hound {on|off}`</b><br/>
-Turns Cyber Hounds on or off for all players.<br/>
+<b>Command: `/wolves {on|off}` or `/wolves {on|off}` or `/wolfs {on|off}` or `/wolf {on|off}`</b><br/>
+Turns Wolves on or off for all players.<br/>
 This works on Single player, as well as Multiplayer.<br/>
 Examples:<br/>
-`/hounds off`<br/>
+`/wolves off`<br/>
 <br/>
 
 <b>Command: `/spiders {on|off}` or `/spider {on|off}`</b><br/>
