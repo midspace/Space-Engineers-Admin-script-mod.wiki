@@ -51,3 +51,58 @@ There are some variables you can use in the text of the motd that will be initia
 - `%USER_NAME%` - will be replaced by the user's own name.
 
 If you have ideas for further variables please let us know.
+
+<h1>Chat Commands</h1>
+The following are Admin only commands for setting configuration:<br/>
+<br/>
+
+<b>Command: `/cfg motd`</b><br/>
+Sets the content of the message of the day. Note that if you set the motd to an empty value it won't be displayed.<br/>
+Examples:<br/>
+`/cfg MessageOfTheDay Welcome to our server.`<br/>
+
+The following example can be done by pasting your multiple lines text directly into the chat bar and pressing Enter:<br/>
+```
+/cfg motd Welcome to our server.
+Please enjoy your time.
+Obey the rules set out below
+```
+<br/>
+
+<b>Command: `/cfg motdsic`</b><br/>
+Determines if the message of the day is shown in chat or in a dialog. Only True or False is valid.<br/>
+Examples:<br/>
+`/cfg motdsic true`<br/>
+`/cfg MotdShowInChat false` - alternate<br/>
+<br/>
+
+<b>Command: `/cfg motdhl`</b><br/>
+Sets the headline of the message of the day. Note that it won't be saved until the server shuts down even though it is active. If someone reloads the config before it is saved (manually or at shutdown) the headline will be changed back to that one in the config file.
+Only shown in dialog.<br/>
+Examples:<br/>
+`/cfg motdhl Welcome on the server!`<br/>
+`/cfg MotdHeadLine Welcome on the server!` - alternative<br/>
+<br/>
+
+<b>Command: `/cfg adminlevel`</b><br/>
+Sets the default level for admins to a certain level. Please note that levels that were already set won't be changed.<br/>
+<br/>
+
+<b>Command: `/cfg ngi`</b><br/>
+Determines if it is allowed to grind ships that are set indestructible.<br/>
+Examples:<br/>
+`/cfg ngi true` - stops grinders from working on indestructible ships.<br/>
+`/cfg NoGrindIndestructible false` - alternate. Allows grinders to work on indestructible ships.<br/>
+<br/>
+
+<b>Command: `/cfg save`</b><br/>
+Saves the config to the files.<br/>
+<br/>
+
+<b>Command: `/cfg reload`</b><br/>
+Reloads the config from the files and reverts any changes you made since the last save.<br/>
+<br/>
+
+<b>Command: `/cfg show`</b><br/>
+Shows the config.<br/>
+<br/>
