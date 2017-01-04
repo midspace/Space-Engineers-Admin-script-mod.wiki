@@ -96,7 +96,7 @@ Examples:<br/>
 <br/>
 
 <b>Command: `/cfg save`</b><br/>
-Saves the config to the files.<br/>
+Saves the config to the files. If you have made changes to your Admin configuration, they will need to be saved with this command.<br/>
 <br/>
 
 <b>Command: `/cfg reload`</b><br/>
