@@ -57,7 +57,7 @@ The following are Admin only commands for setting configuration:<br/>
 <br/>
 
 <b>Command: `/cfg motd`</b><br/>
-Sets the content of the message of the day. Note that if you set the motd to an empty value it won't be displayed.<br/>
+Sets the content of the message of the day. Note that if you set the motd to an empty value it won't be displayed. You will need to save any changes (see `/cfg save` below).<br/>
 Examples:<br/>
 `/cfg MessageOfTheDay Welcome to our server.`<br/>
 
@@ -70,7 +70,7 @@ Obey the rules set out below
 <br/>
 
 <b>Command: `/cfg motdsic`</b><br/>
-Determines if the message of the day is shown in chat or in a dialog. Only True or False is valid.<br/>
+Determines if the message of the day is shown in chat or in a dialog. Only True or False is valid. You will need to save any changes (see `/cfg save` below).<br/>
 Examples:<br/>
 `/cfg motdsic true`<br/>
 `/cfg MotdShowInChat false` - alternate<br/>
