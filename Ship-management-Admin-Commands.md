@@ -4,6 +4,8 @@ The following are Admin only commands for ship management:<br/>
 <b>Command: `/builtBy {Player|B#}`</b><br/>
 Sets the BuiltBy of the targeted ship to the specified player or bot.<br/>
 Use the `/status` or `/listbots` commands for players or NPCs.<br/>
+<b>Note:</b> You cannot change the /BuiltBy if it is blank. It may be blank if you have an older save game before the BuiltBy tag was added to support player block limits.</br\>
+You can only change the BuiltBy from one NPC/Player to another NPC/Player.</br\>
 <br/>
 
 <b>Command: `/listprefabs {filter}`</b><br/>
