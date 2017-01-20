@@ -1,6 +1,10 @@
 The following are Admin only commands for ship management:<br/>
 <br/>
 
+<b>Command: `/builtBy {Player|B#}`</b><br/>
+Sets the BuiltBy of the targeted ship to the specified player or bot.<br/>
+<br/>
+
 <b>Command: `/listprefabs {filter}`</b><br/>
 List ships in the Prefabs.<br/>
 Optional {filter} to refine your search by name.<br/>
