@@ -9,6 +9,7 @@
 - <a href="Inventory-management-Admin-Commands">Inventory management</a>
 - <a href="Miscellaneous-Admin-Commands">Miscellaneous</a>
 - <a href="Movement-position-management-Admin-Commands">Movement/position management</a>
+- <a href="NPC-management-Admin-Commands">NPC management Admin Commands</a>
 - <a href="Player-management-Admin-Commands">Player management</a>
 - <a href="Session-management-Admin-Commands">Session management</a>
 - <a href="Ship-management-Admin-Commands">Ship management</a>
