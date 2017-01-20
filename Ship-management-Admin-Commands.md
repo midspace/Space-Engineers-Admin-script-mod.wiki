@@ -77,6 +77,10 @@ Claims ownership of the {#} specified ship. All own-able blocks are transferred 
 Works on a specific {#} ship, or the targeted ship in the player crosshairs.<br/>
 <br/>
 
+<b>Command: `/repair {#}`</b><br/>
+Repairs the specified <#> or targeted ship. Does not replace missing components.<br/>
+<br/>
+
 <b>Command: `/revoke {#}`</b><br/>
 Removes ownership of all cubes in specified {#} ship.<br/>
 Works on a specific {#} ship, or the targeted ship in the player crosshairs.<br/>
