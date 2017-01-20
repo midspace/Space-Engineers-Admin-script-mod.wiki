@@ -30,13 +30,13 @@ A full list of current commands is available in the following pages.
 <tr><td><a href="Inventory-management-Admin-Commands">Inventory management Admin</a></td>
 <td>/countobjects, /pullobjects, /collectobjects, /drop, /invadd, /invins, /invinsert, /invclear</td></tr>
 <tr><td><a href="Ship-management-Admin-Commands">Ship management Admin</a></td>
-<td>/listprefabs, /addprefab, /addwireframe, /listships, /listships2, /stop, /off, /on, /claim, /revoke, /share, /deleteship, /scaledown, /scaleup, /cuberenumber, /cuberename, /repair</td></tr>
+<td>/builtby, /listprefabs, /addprefab, /addwireframe, /listships, /listships2, /stop, /off, /on, /claim, /revoke, /share, /deleteship, /scaledown, /scaleup, /cuberenumber, /cuberename, /repair</td></tr>
 <tr><td><a href="Faction-management-Admin-Commands">Faction management Admin</a></td>
 <td>/fd, /fj, /fk, /fr, /fp, /fa</td></tr>
 <tr><td><a href="Asteroid-management-Admin-Commands">Asteroid management Admin</a></td>
 <td>/listasteroids, /listplanets, /deleteplanet, /rotateroid, /createroid, /createroidsphere, /listvoxels, /addvoxel, /scanore</td></tr>
 <tr><td><a href="NPC-management-Admin-Commands">NPC management Admin</a></td>
-<td>/addwolf, /addspider</td></tr>
+<td>/listbots, /addwolf, /addspider</td></tr>
 <tr><td><a href="Session-management-Admin-Commands">Session management Admin</a></td>
 <td>/copypaste, /creative, /spectator, /weapons, /cyberhounds, /spiders</td></tr>
 
