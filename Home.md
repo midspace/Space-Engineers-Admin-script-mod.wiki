@@ -30,7 +30,7 @@ A full list of current commands is available in the following pages.
 <tr><td><a href="Inventory-management-Admin-Commands">Inventory management Admin</a></td>
 <td>/countobjects, /pullobjects, /collectobjects, /drop, /invadd, /invins, /invinsert, /invclear</td></tr>
 <tr><td><a href="Ship-management-Admin-Commands">Ship management Admin</a></td>
-<td>/builtby, /listprefabs, /addprefab, /addwireframe, /listships, /listships2, /stop, /off, /on, /claim, /revoke, /share, /deleteship, /scaledown, /scaleup, /cuberenumber, /cuberename, /repair</td></tr>
+<td>/builtby, /listprefabs, /addprefab, /addwireframe, /listships, /listships2, /stop, /off, /on, /claim, /repair, /revoke, /share, /destructible, /deleteship, /scaledown, /scaleup, /switch, /cuberenumber, /cuberename</td></tr>
 <tr><td><a href="Faction-management-Admin-Commands">Faction management Admin</a></td>
 <td>/fd, /fj, /fk, /fr, /fp, /fa</td></tr>
 <tr><td><a href="Asteroid-management-Admin-Commands">Asteroid management Admin</a></td>
