@@ -48,6 +48,9 @@ Settings:<br/>
     Inverts the protection so that everything is protected but objects inside protection areas.<br/>
 - `enable`<br/>
     Enables or disables the whole protection.<br/>
+- `landinggear`<br/>
+    Allows or disables the use of landing gear in any protection area.<br/>
+
 Example: `/pa cfg enable true`
 
 Alias: `/pa`<br/>
