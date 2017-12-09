@@ -2,7 +2,8 @@ The following are user commands and are available to all players:<br/>
 <br/>
 
 <b>Command: `/chat {entries}`</b><br/>
-Shows the chat's history. By default it shows the last 100 entries.<br/>
+Shows the global chat history. By default it shows the last 100 entries.<br/>
+This also includes when a player connects and disconnects from the server.<br/>
 <br/>
 
 <b>Command: `/date`</b><br/>
@@ -35,12 +36,6 @@ Displays your position.<br/>
 
 <b>Command: `/pos {on|off}`</b><br/>
 Turn {on} to continue displaying your position, updating once a second.<br/>
-<br/>
-
-Removed as of 1.136, as it is now supported in game.<br/>
-~~<b>Command: `/savetoolbar` or `/savecockpit`</b>~~<br/>
-~~In multiplayer, will save the toolbar in the current cockpit. This will allow it to persist without the need to build from a blueprint.~~<br/>
-~~Note: You must be inside of the cockpit (or remote cube), and you must own the cockpit (or not be owned at all).~~<br/>
 <br/>
 
 <b>Command: `/settings`</b><br/>
