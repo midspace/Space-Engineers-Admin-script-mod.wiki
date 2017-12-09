@@ -37,9 +37,10 @@ Renames and renumbers the custom names of terminal blocks back to their original
 <b>Command: `/deleteship {#}`</b> or <b>`/delship {#}`</b><br/>
 Deletes the specified {#} ship, or the ship in the player crosshairs.<br/>
 Examples:<br/>
-`/deleteship Largeship 1234`<br/>
-`/deleteship`<br/>
-`/deleteship #23`<br/>
+`/deleteship Largeship 1234` &nbsp; will delete the ship by that name.<br/>
+`/deleteship` &nbsp; will delete the targeted ship.<br/>
+`/deleteship #23` &nbsp; will delete the 23rd ship in the <a href="Hotlists">Hotlist</a> created by using `/listships`<br/>
+`/deleteship **` &nbsp; will delete all ships in the <a href="Hotlists">Hotlist</a> created by using `/listships`<br/>
 <br/>
 
 <b>Command: `/destructible On|Off {#}`</b> or <b>`/destruct On|Off {#}`</b><br/>
@@ -58,56 +59,62 @@ Examples:<br/>
 <b>Command: `/listships {filter}`</b><br/>
 List in-game ships/stations.<br/>
 Optional {filter} to refine your search by ship name or antenna/beacon name.<br/>
+This command generates a <a href="Hotlists">Hotlist</a> which can be used by other commands.<br/>
+The entire list of ships that is returned is also accessible as a hotlist as "**".<br/>
 <br/>
 
 <b>Command: `/elistships {filter}`</b><br/>
 List in-game ships/stations, position and distance.<br/>
 Optional {filter} to refine your search by ship name or antenna/beacon name.<br/>
+This command generates a <a href="Hotlists">Hotlist</a> which can be used by other commands.<br/>
+The entire list of ships that is returned is also accessible as a hotlist as "**".<br/>
 <br/>
 
 <b>Command: `/stop {#}`</b><br/>
 Stops the specified {#} ship. Turns on dampeners, and initiates thrusters. Unpowered ships will also stop. Includes attached rotors and pistons!<br/>
-Works on a specific {#} ship, or the targeted ship in the player crosshairs.<br/>
+Works on a specific {#} <a href="Hotlists">Hotlist</a> ship, or the targeted ship in the player crosshairs.<br/>
 <br/>
 
 <b>Command: `/off {#}`</b><br/>
 Turns off all reactor and battery power in the specified {#} ship.<br/>
-Works on a specific {#} ship, or the targeted ship in the player crosshairs.<br/>
+Works on a specific {#} <a href="Hotlists">Hotlist</a> ship, or the targeted ship in the player crosshairs.<br/>
 <br/>
 
 <b>Command: `/on {#}`</b><br/>
 Turns on all reactor and battery power in the specified {#} ship.<br/>
-Works on a specific {#} ship, or the targeted ship in the player crosshairs.<br/>
+Works on a specific {#} <a href="Hotlists">Hotlist</a> ship, or the targeted ship in the player crosshairs.<br/>
 <br/>
 
 <b>Command: `/claim {#}`</b><br/>
 Claims ownership of the {#} specified ship. All own-able blocks are transferred to you.<br/>
-Works on a specific {#} ship, or the targeted ship in the player crosshairs.<br/>
+Works on a specific {#} <a href="Hotlists">Hotlist</a> ship, or the targeted ship in the player crosshairs.<br/>
 <br/>
 
 <b>Command: `/repair {#}`</b><br/>
-Repairs the specified <#> or targeted ship. Does not replace missing components.<br/>
+Repairs the specified <#> <a href="Hotlists">Hotlist</a> or targeted ship. Does not replace missing components.<br/>
 <br/>
 
 <b>Command: `/revoke {#}`</b><br/>
 Removes ownership of all cubes in specified {#} ship.<br/>
-Works on a specific {#} ship, or the targeted ship in the player crosshairs.<br/>
+Works on a specific {#} <a href="Hotlists">Hotlist</a> ship, or the targeted ship in the player crosshairs.<br/>
 <br/>
 
 <b>Command: `/share{#}`</b><br/>
 Share ownership of the <#> specified ship to All, without removing the original owner.<br/>
-Works on a specific {#} ship, or the targeted ship in the player crosshairs.<br/>
+Works on a specific {#} <a href="Hotlists">Hotlist</a> ship, or the targeted ship in the player crosshairs.<br/>
 <br/>
 
 <b>Command: `/scaledown {#}`</b><br/>
 Converts a large ship into a small ship, also converts all cubes to small.<br/>
 Cubes that do not have a match will be removed.<br/>
+Works on a specific {#} <a href="Hotlists">Hotlist</a> ship, or the targeted ship in the player crosshairs.<br/>
 Note, this is still in progress and some cubes do not have a correct rotation. Subgrids are not supported as yet (wheels, rotors, pistons).<br/>
 <br/>
 
 <b>Command: `/scaleup {#}`</b><br/>
 Converts a small ship into a large ship, also converts all cubes to large.<br/>
 Cubes that do not have a match will be removed.<br/>
+Works on a specific {#} <a href="Hotlists">Hotlist</a> ship, or the targeted ship in the player crosshairs.<br/>
 Note, this is still in progress and some cubes do not have a correct rotation.<br/>
 Subgrids are not supported as yet (wheels, rotors, pistons).<br/>
 <br/>
