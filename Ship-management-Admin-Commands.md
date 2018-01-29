@@ -40,7 +40,7 @@ Examples:<br/>
 `/deleteship Largeship 1234` &nbsp; will delete the ship by that name.<br/>
 `/deleteship` &nbsp; will delete the targeted ship.<br/>
 `/deleteship #23` &nbsp; will delete the 23rd ship in the <a href="Hotlists">Hotlist</a> created by using `/listships`<br/>
-`/deleteship **` &nbsp; will delete all ships in the <a href="Hotlists">Hotlist</a> created by using `/listships`<br/>
+`/deleteship **` &nbsp; will delete all ships in the <a href="Hotlists">Hotlist</a> created by using `/listships`. You would filter your hotlist until it showed only the items you wanted, ie., `/listships container` followed by `/delship **`<br/>
 <br/>
 
 <b>Command: `/destructible On|Off {#}`</b> or <b>`/destruct On|Off {#}`</b><br/>
