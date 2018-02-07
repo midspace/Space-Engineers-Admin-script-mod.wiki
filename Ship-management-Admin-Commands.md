@@ -7,7 +7,7 @@ Use the `/status` or `/listbots` commands for players or NPCs.<br/>
 <b>Note:</b><br/>
 * You cannot change the /BuiltBy if it is blank. It may be blank if you have an older save game before the BuiltBy tag was added to support player block limits.<br/>
 * You can only change the BuiltBy from one NPC/Player to another NPC/Player.</br\>
-* The BuiltBy may not update immediately on servers. It is only a UI issue with the game. Disconnecting and reconnecting to the server will show the correct BuiltBy name.
+* The BuiltBy may not show correctly on the Welder/Grinder display on dedicated servers after changing it. It is only a UI issue with the game. The Info panel will show the correct information. Disconnecting and reconnecting to the server will show the correct BuiltBy name in the Grinder/Welder display.
 <br/>
 
 <b>Command: `/listprefabs {filter}`</b><br/>
