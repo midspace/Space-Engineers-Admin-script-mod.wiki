@@ -42,25 +42,10 @@ Teleport you to the specified player {#}.<br/>
 This is a same as using `/tp C{#}`<br/>
 <br/>
 
-~~<b>Command: `/tpfav {name}`</b><br/>
-Teleport player or piloted ship to the previously saved location named {name}.<br/>
-<br/>~~
-
-~~<b>Command: `/tpsave {name}`</b><br/>
-Saves the current position under the {name} for later teleporting to with command /tpfav.
-All position information is saved on the Client computer.<br/>
-<br/>~~
-
-~~<b>Command: `/tpdel {name}`</b><br/>
-Delete the previously saved location named {name}.<br/>
-<br/>~~
-
-~~<b>Command: `/tplist {filter}`</b><br/>
-List the current favorite save points. Optional {filter} to refine your search name.<br/>
-<br/>~~
-
 <b>Command: `/tp ...`</b><br/>
 Teleport is a generic command which accepts multiple types of inputs which will teleport a player or piloted ship safely:<br/>
+
+### Teleporting yourself to a location...
 
 <b>`/tp {X} {Y} {Z}`</b><br/>
 Teleports you to the specified coordinate {X Y Z}.<br/>
@@ -98,6 +83,8 @@ Examples: `/tp "Screaming Angels"`<br/>
 or `/tp "Large Ship 4890"`<br/>
 or `/tp "Screaming Angels #1"`
 
+### Teleporting a specific player to a location...
+
 <b>`/tp C{#} C{#}`</b><br/>
 Teleports the specific player character hotlist number to another specified player character hotlist number.<br/>
 Example: `/tp C8 C4`
@@ -120,6 +107,8 @@ Example: `/tp C2 "Patrol Craft"`<br/>
 or `/tp C8 "Screaming Angels #4"`<br/>
 or `/tp C1 BaseAsteroid`
 
+### Teleporting a specific ship to a location...
+
 <b>`/tp S{#} C{#}`</b><br/>
 Teleports the specific ship hotlist number to the specified player character hotlist number.<br/>
 Example: `/tp C4 S145`
@@ -141,6 +130,8 @@ Teleports the specific ship hotlist number to the named ship, player, planet, as
 Example: `/tp S2 "Patrol Craft"`<br/>
 or `/tp S8 "Screaming Angels #4"`<br/>
 or `/tp S1 BaseAsteroid`
+
+### Teleporting a named entity to a location...
 
 <b>`/tp {name1} {name2}`</b><br/>
 Teleports a named player or ship to another named ship, player, planet, asteroid, gps coordinate.<br/>
