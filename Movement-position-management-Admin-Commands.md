@@ -43,7 +43,13 @@ This is a same as using `/tp C{#}`<br/>
 <br/>
 
 <b>Command: `/tp ...`</b><br/>
-Teleport is a generic command which accepts multiple types of inputs which will teleport a player or piloted ship safely:<br/>
+Teleport is a generic command which accepts multiple types of inputs which will teleport a player or piloted ship safely to an empty location.<br/>
+Examples are listed below:<br/>
+
+<b>Command: `/tpx ...`</b><br/>
+This works the same as `/tp ...`, except it performs no safety checks. You or the specified item will be teleported to the exact location specified.<br/>
+`/tp` and `/tpx` can be used interchangeably.<br/>
+All of the below examples can also be used with `/tpx`:<br/>
 
 ### Teleporting yourself to a location...
 
@@ -139,10 +145,6 @@ Example: `/tp Miner1 "Patrol Craft"`<br/>
 or `/tp Sp[a]cemarine "Screaming Angels"`<br/>
 or `/tp "Mine Layer" BaseAsteroid`
 
-<br/>
-
-<b>Command: `/tpx ...`</b><br/>
-This works the same as `/tp ...`, except it performs no safety checks. You or the specified item will be teleported to the exact location specified.<br/>
 <br/>
 
 <b>Warning:</br><br/>
