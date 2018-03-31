@@ -128,3 +128,29 @@ Examples:<br/>
 `/switch progr timer off`<br/>
 `/switch weap off`<br/>
 <br/>
+
+<b>Command: `/tostation {#}`</b><br/>
+Converted the {#} ship into a static station.<br/>
+Works on a specific {#} <a href="Hotlists">Hotlist</a> ship, or the targeted ship in the player crosshairs.<br/>
+<br/>
+
+<b>Command: `/toship {#}`</b><br/>
+Converted the {#} station into a ship.<br/>
+Works on a specific {#} <a href="Hotlists">Hotlist</a> ship, or the targeted ship in the player crosshairs.<br/>
+<br/>
+
+
+<b>Command: `/mirror <red> <green> <blue>`</b><br/>
+Will mirror the cubes of the targeted ship grid.<br/>
+The targeted ship grid must have a symmetry plane defined using the `N` and `M` keys, that will appear as a red, green or blue planes.<br/>
+The symmetry does not have to be turned on when `/mirror` is used.<br/>
+If multiple symmetry planes have been defined, you can mirror a single axis by specifying the color of the plane. See the examples below.<br/>
+Note, that while existing blocks are checked on the targeted grid, no checks are made for any other grid including subgrids that may overlap the grid. Clang will occur if there is another grid in the way.<br/>
+Also, this command is not fully supported on Dedicated Server. If you run the command, you will have to leave and rejoin the server to see the results. This bug has been logged with Keen.<br/>
+Examples:<br/>
+`/mirror`<br/>
+`/mirror red`<br/>
+`/mirror g`<br/>
+`/mirror r b`<br/>
+<br/>
+<br/>
