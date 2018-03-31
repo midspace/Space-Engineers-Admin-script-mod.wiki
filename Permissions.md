@@ -30,6 +30,7 @@ Example: `/perm command list roid`<br/>
 - <b>setlevel</b><br/>
 Sets the level of a player to the specified value. Remind that you have to set useplayerlevel to true otherwise using this won't make any difference.<br/>
 Example: `/perm player setlevel MyPlayerName 150`<br/>
+Example: `/perm player setlevel "My Long Player Name" 150`<br/>
 <br/>
 - <b>extend</b><br/>
 Grants the specified player to use the specified command regardless of his level. When a player has extended rights use 'restrict' to restore normal permissions. When a player has restricted rights you can use this command to restore normal permissions.<br/>
